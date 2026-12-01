@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T07:47:53+00:00",
+  "generated_at": "2026-12-01T08:58:50+00:00",
   "market": {
-    "state": "closed",
+    "state": "pre",
     "session_open": "2026-12-01T14:30:00+00:00",
     "session_close": "2026-12-01T21:00:00+00:00",
     "as_of": "2026-11-30T21:00:00+00:00",
@@ -45,21 +45,21 @@
   },
   "vix": {
     "symbol": "^VIX",
-    "date": "2026-11-30",
-    "close": 21.96,
-    "prev_close": 23.81,
-    "change_pct": -7.77,
-    "in_session": false,
+    "date": "2026-12-01",
+    "close": 21.3,
+    "prev_close": 21.96,
+    "change_pct": -3.01,
+    "in_session": true,
     "close_from_quote": false,
-    "as_of": "2026-11-30T21:15:01+00:00",
-    "sma150": 17.69,
-    "distance_from_sma150_pct": 24.14,
+    "as_of": "2026-12-01T08:43:46+00:00",
+    "sma150": 17.72,
+    "distance_from_sma150_pct": 20.22,
     "streak_direction": "red",
     "streak_count": 3,
     "streak_through": "2026-11-30",
-    "return_5d_pct": -17.51,
-    "return_20d_pct": 3.83,
-    "percentile_1y": 85.3
+    "return_5d_pct": -19.2,
+    "return_20d_pct": 2.26,
+    "percentile_1y": 83.7
   },
   "sectors": {
     "XLP": {
@@ -157,9 +157,9 @@
     "rsp_minus_spy_20d_pct": 2.74
   },
   "fear_greed": {
-    "score": 29.1,
+    "score": 28.8,
     "rating": "fear",
-    "as_of": "2026-12-01T01:00:00+00:00",
+    "as_of": "2026-12-01T08:40:46+00:00",
     "previous_close": 29.1,
     "previous_1_week": 11.0
   },
