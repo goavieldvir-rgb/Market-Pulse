@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:24:11+00:00",
+  "generated_at": "2026-12-02T12:02:08+00:00",
   "market": {
     "state": "pre",
     "session_open": "2026-12-02T14:30:00+00:00",
@@ -46,20 +46,20 @@
   "vix": {
     "symbol": "^VIX",
     "date": "2026-12-02",
-    "close": 19.67,
+    "close": 19.55,
     "prev_close": 19.26,
-    "change_pct": 2.13,
+    "change_pct": 1.51,
     "in_session": true,
     "close_from_quote": false,
-    "as_of": "2026-12-02T11:09:01+00:00",
+    "as_of": "2026-12-02T11:47:01+00:00",
     "sma150": 17.71,
-    "distance_from_sma150_pct": 11.04,
+    "distance_from_sma150_pct": 10.37,
     "streak_direction": "red",
     "streak_count": 4,
     "streak_through": "2026-12-01",
-    "return_5d_pct": -30.47,
-    "return_20d_pct": 18.42,
-    "percentile_1y": 77.4
+    "return_5d_pct": -30.89,
+    "return_20d_pct": 17.7,
+    "percentile_1y": 77.0
   },
   "sectors": {
     "XLP": {
@@ -159,7 +159,7 @@
   "fear_greed": {
     "score": 30.8,
     "rating": "fear",
-    "as_of": "2026-12-02T11:07:01+00:00",
+    "as_of": "2026-12-02T11:46:01+00:00",
     "previous_close": 35.0,
     "previous_1_week": 20.9
   },
