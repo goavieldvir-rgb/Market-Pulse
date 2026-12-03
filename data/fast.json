@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-03T20:34:00+00:00",
+  "generated_at": "2026-12-03T20:34:12+00:00",
   "market": {
     "state": "open",
     "session_open": "2026-12-03T14:30:00+00:00",
     "session_close": "2026-12-03T21:00:00+00:00",
-    "as_of": "2026-12-03T20:33:57+00:00",
+    "as_of": "2026-12-03T20:34:09+00:00",
     "session_date": "2026-12-03"
   },
   "spy": {
     "symbol": "SPY",
     "date": "2026-12-03",
-    "close": 738.67,
+    "close": 738.7,
     "prev_close": 738.86,
-    "change_pct": -0.03,
+    "change_pct": -0.02,
     "in_session": true,
     "close_from_quote": false,
-    "as_of": "2026-12-03T20:33:57+00:00",
+    "as_of": "2026-12-03T20:34:09+00:00",
     "sma150": 752.74,
     "distance_from_sma150_pct": -1.87,
     "streak_direction": "red",
@@ -28,37 +28,37 @@
   "qqq": {
     "symbol": "QQQ",
     "date": "2026-12-03",
-    "close": 672.19,
+    "close": 672.11,
     "prev_close": 666.26,
-    "change_pct": 0.89,
+    "change_pct": 0.88,
     "in_session": true,
     "close_from_quote": false,
-    "as_of": "2026-12-03T20:33:56+00:00",
+    "as_of": "2026-12-03T20:34:09+00:00",
     "sma150": 709.55,
-    "distance_from_sma150_pct": -5.27,
+    "distance_from_sma150_pct": -5.28,
     "streak_direction": "red",
     "streak_count": 1,
     "streak_through": "2026-12-02",
-    "return_5d_pct": 6.04,
-    "return_20d_pct": -2.86,
+    "return_5d_pct": 6.02,
+    "return_20d_pct": -2.87,
     "percentile_1y": 46.8
   },
   "vix": {
     "symbol": "^VIX",
     "date": "2026-12-03",
-    "close": 18.71,
+    "close": 18.72,
     "prev_close": 18.38,
-    "change_pct": 1.8,
+    "change_pct": 1.85,
     "in_session": true,
     "close_from_quote": false,
-    "as_of": "2026-12-03T20:18:46+00:00",
+    "as_of": "2026-12-03T20:19:01+00:00",
     "sma150": 17.71,
-    "distance_from_sma150_pct": 5.62,
+    "distance_from_sma150_pct": 5.68,
     "streak_direction": "red",
     "streak_count": 5,
     "streak_through": "2026-12-02",
-    "return_5d_pct": -30.19,
-    "return_20d_pct": -33.61,
+    "return_5d_pct": -30.15,
+    "return_20d_pct": -33.57,
     "percentile_1y": 68.7
   },
   "sectors": {
@@ -67,17 +67,17 @@
       "date": "2026-12-03",
       "close": 91.58,
       "prev_close": 91.67,
-      "change_pct": -0.1,
+      "change_pct": -0.09,
       "in_session": true,
       "close_from_quote": false,
-      "as_of": "2026-12-03T20:33:57+00:00",
+      "as_of": "2026-12-03T20:34:10+00:00",
       "sma150": 85.56,
-      "distance_from_sma150_pct": 7.03,
+      "distance_from_sma150_pct": 7.05,
       "streak_direction": "green",
       "streak_count": 1,
       "streak_through": "2026-12-02",
-      "return_5d_pct": -0.79,
-      "return_20d_pct": -0.4,
+      "return_5d_pct": -0.77,
+      "return_20d_pct": -0.39,
       "percentile_1y": 97.2
     },
     "XLU": {
@@ -85,17 +85,17 @@
       "date": "2026-12-03",
       "close": 44.62,
       "prev_close": 44.5,
-      "change_pct": 0.26,
+      "change_pct": 0.27,
       "in_session": true,
       "close_from_quote": false,
-      "as_of": "2026-12-03T20:33:58+00:00",
+      "as_of": "2026-12-03T20:34:07+00:00",
       "sma150": 43.61,
-      "distance_from_sma150_pct": 2.3,
+      "distance_from_sma150_pct": 2.32,
       "streak_direction": "green",
       "streak_count": 2,
       "streak_through": "2026-12-02",
-      "return_5d_pct": 2.3,
-      "return_20d_pct": 2.3,
+      "return_5d_pct": 2.32,
+      "return_20d_pct": 2.32,
       "percentile_1y": 60.3
     },
     "XLY": {
@@ -106,7 +106,7 @@
       "change_pct": -0.5,
       "in_session": true,
       "close_from_quote": false,
-      "as_of": "2026-12-03T20:33:55+00:00",
+      "as_of": "2026-12-03T20:34:10+00:00",
       "sma150": 115.96,
       "distance_from_sma150_pct": 4.13,
       "streak_direction": "red",
@@ -121,30 +121,30 @@
     "RSP": {
       "symbol": "RSP",
       "date": "2026-12-03",
-      "close": 219.75,
+      "close": 219.78,
       "prev_close": 219.62,
-      "change_pct": 0.06,
+      "change_pct": 0.07,
       "in_session": true,
       "close_from_quote": false,
-      "as_of": "2026-12-03T20:33:55+00:00",
+      "as_of": "2026-12-03T20:34:08+00:00",
       "sma150": 213.71,
-      "distance_from_sma150_pct": 2.82,
+      "distance_from_sma150_pct": 2.84,
       "streak_direction": "green",
       "streak_count": 2,
       "streak_through": "2026-12-02",
-      "return_5d_pct": 1.86,
-      "return_20d_pct": -1.61,
+      "return_5d_pct": 1.87,
+      "return_20d_pct": -1.59,
       "percentile_1y": 89.7
     },
     "SPY": {
       "symbol": "SPY",
       "date": "2026-12-03",
-      "close": 738.67,
+      "close": 738.7,
       "prev_close": 738.86,
-      "change_pct": -0.03,
+      "change_pct": -0.02,
       "in_session": true,
       "close_from_quote": false,
-      "as_of": "2026-12-03T20:33:57+00:00",
+      "as_of": "2026-12-03T20:34:09+00:00",
       "sma150": 752.74,
       "distance_from_sma150_pct": -1.87,
       "streak_direction": "red",
@@ -154,7 +154,7 @@
       "return_20d_pct": -3.67,
       "percentile_1y": 52.8
     },
-    "rsp_minus_spy_20d_pct": 2.06
+    "rsp_minus_spy_20d_pct": 2.08
   },
   "fear_greed": {
     "score": 47.1,
@@ -167,29 +167,29 @@
     {
       "symbol": "XLK",
       "name": "Technology",
-      "close": 167.09,
-      "change_pct": 1.84,
-      "return_5d_pct": 7.25,
-      "return_20d_pct": -5.33,
-      "distance_from_sma150_pct": -8.15
+      "close": 167.05,
+      "change_pct": 1.82,
+      "return_5d_pct": 7.23,
+      "return_20d_pct": -5.35,
+      "distance_from_sma150_pct": -8.17
     },
     {
       "symbol": "XLI",
       "name": "Industrials",
-      "close": 172.33,
-      "change_pct": 0.85,
-      "return_5d_pct": 5.76,
-      "return_20d_pct": 1.69,
-      "distance_from_sma150_pct": -1.03
+      "close": 172.37,
+      "change_pct": 0.87,
+      "return_5d_pct": 5.78,
+      "return_20d_pct": 1.71,
+      "distance_from_sma150_pct": -1.01
     },
     {
       "symbol": "XLE",
       "name": "Energy",
-      "close": 62.9,
-      "change_pct": -1.16,
-      "return_5d_pct": 3.28,
-      "return_20d_pct": -0.98,
-      "distance_from_sma150_pct": 3.35
+      "close": 62.91,
+      "change_pct": -1.15,
+      "return_5d_pct": 3.29,
+      "return_20d_pct": -0.97,
+      "distance_from_sma150_pct": 3.36
     },
     {
       "symbol": "XLC",
@@ -197,8 +197,8 @@
       "close": 108.64,
       "change_pct": -1.75,
       "return_5d_pct": 3.09,
-      "return_20d_pct": 3.5,
-      "distance_from_sma150_pct": -1.76
+      "return_20d_pct": 3.51,
+      "distance_from_sma150_pct": -1.75
     },
     {
       "symbol": "XLY",
@@ -213,63 +213,63 @@
       "symbol": "XLU",
       "name": "Utilities",
       "close": 44.62,
-      "change_pct": 0.26,
-      "return_5d_pct": 2.3,
-      "return_20d_pct": 2.3,
-      "distance_from_sma150_pct": 2.3
+      "change_pct": 0.27,
+      "return_5d_pct": 2.32,
+      "return_20d_pct": 2.32,
+      "distance_from_sma150_pct": 2.32
     },
     {
       "symbol": "XLB",
       "name": "Materials",
-      "close": 52.1,
-      "change_pct": 1.06,
-      "return_5d_pct": 1.75,
-      "return_20d_pct": -3.33,
-      "distance_from_sma150_pct": 1.61
+      "close": 52.12,
+      "change_pct": 1.08,
+      "return_5d_pct": 1.77,
+      "return_20d_pct": -3.31,
+      "distance_from_sma150_pct": 1.63
     },
     {
       "symbol": "XLF",
       "name": "Financials",
-      "close": 56.51,
-      "change_pct": -1.23,
-      "return_5d_pct": -0.01,
-      "return_20d_pct": -4.55,
-      "distance_from_sma150_pct": 2.13
+      "close": 56.52,
+      "change_pct": -1.21,
+      "return_5d_pct": 0.01,
+      "return_20d_pct": -4.54,
+      "distance_from_sma150_pct": 2.15
     },
     {
       "symbol": "XLRE",
       "name": "Real Estate",
-      "close": 43.81,
-      "change_pct": 0.06,
-      "return_5d_pct": -0.1,
-      "return_20d_pct": -2.89,
-      "distance_from_sma150_pct": -0.1
+      "close": 43.82,
+      "change_pct": 0.07,
+      "return_5d_pct": -0.09,
+      "return_20d_pct": -2.88,
+      "distance_from_sma150_pct": -0.09
     },
     {
       "symbol": "XLV",
       "name": "Health Care",
-      "close": 182.32,
-      "change_pct": -0.83,
-      "return_5d_pct": -0.74,
-      "return_20d_pct": -3.87,
-      "distance_from_sma150_pct": 9.82
+      "close": 182.35,
+      "change_pct": -0.81,
+      "return_5d_pct": -0.72,
+      "return_20d_pct": -3.85,
+      "distance_from_sma150_pct": 9.84
     },
     {
       "symbol": "XLP",
       "name": "Consumer Staples",
       "close": 91.58,
-      "change_pct": -0.1,
-      "return_5d_pct": -0.79,
-      "return_20d_pct": -0.4,
-      "distance_from_sma150_pct": 7.03
+      "change_pct": -0.09,
+      "return_5d_pct": -0.77,
+      "return_20d_pct": -0.39,
+      "distance_from_sma150_pct": 7.05
     }
   ],
   "sector_rotation": {
-    "defensive_avg_return_5d_pct": 0.75,
+    "defensive_avg_return_5d_pct": 0.77,
     "cyclical_return_5d_pct": 2.77,
-    "defensive_minus_cyclical_5d_pct": -2.02,
-    "defensive_avg_return_20d_pct": 0.95,
+    "defensive_minus_cyclical_5d_pct": -2.0,
+    "defensive_avg_return_20d_pct": 0.96,
     "cyclical_return_20d_pct": -1.29,
-    "defensive_minus_cyclical_20d_pct": 2.24
+    "defensive_minus_cyclical_20d_pct": 2.25
   }
 }
