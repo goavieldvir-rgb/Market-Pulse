@@ -1,0 +1,1474 @@
+{
+  "schema": 1,
+  "week_of": "2026-12-07",
+  "label": "Dec 7–11, 2026",
+  "published": "2026-12-06",
+  "title": "A flat week, an ugly Friday: Nvidia’s late filing and a jobs drop push the S&P 500 back under its 200-day",
+  "deck": "The S&P 500 ended at 7,297.07, down 0.01%, after closing above its 200-day average Tuesday through Thursday. Friday undid it: a report of stalling OpenAI revenue, a surprise loss of 6,000 jobs and a 7.8% drop in Nvidia sent the index down 1.5%, and after the close Nvidia said its quarterly report would be late. Eight of 11 sectors rose. Bitcoin fell 24.2%. Next: the Fed Wednesday, with a hike about 97% priced, and November CPI Thursday.",
+  "tldr": [
+    {
+      "label": "What changed",
+      "text": "The S&P 500 slipped 0.01% to 7,297.07. It reclaimed its 200-day line Tuesday and held it through Thursday, then lost it in Friday’s 1.5% drop. Eight of 11 sectors rose, led by industrials (+3.07%); financials fell 1.24%. Nvidia fell 7.8% for the week and bitcoin 24.2%."
+    },
+    {
+      "label": "What’s next",
+      "text": "The Fed decides Wednesday at 2pm ET, with a 25 bp hike about 97% priced; Broadcom and Adobe report that evening, and Nvidia’s delayed 10-Q is due. November CPI is Thursday at 8:30am ET. Government funding runs out Friday."
+    },
+    {
+      "label": "Who’s buying",
+      "text": "Burry disclosed bets against 10 big “safe” stocks, including Apple, Costco, Coca-Cola and JPMorgan. ARK bought Coinbase, Circle and a bitcoin ETF into the crash and sold Cloudflare and Palantir. 46 of 50 House trades disclosed were sales. Trump, Pelosi, Berkshire, Ackman: nothing new."
+    }
+  ],
+  "scorecard": [
+    {
+      "call": "Jobs on Friday",
+      "outcome": "Payrolls fell 6,000 against about +90,000 expected, and September and October were revised down a combined 78,000. Unemployment dipped to 4.0% only because the labor force shrank. The December hike stayed priced (97% on Kalshi Friday), and CME FedWatch put a further January hike at about 68%.",
+      "verdict": "A big miss; the hike is still priced",
+      "tone": "down"
+    },
+    {
+      "call": "7,354 above, 6,883 below",
+      "outcome": "The index closed above the 200-day on Tuesday at 7,404.20 and held it for three sessions, peaking at 7,427.36. It never got near 7,600. Friday’s 1.5% drop took it back to 7,297.07, below the 200-day, now 7,367. The 6,883 risk line was never tested; the week’s low was 7,269.20.",
+      "verdict": "Reclaimed, then lost on Friday",
+      "tone": "neutral"
+    },
+    {
+      "call": "Chips face Congress and earnings",
+      "outcome": "Huang testified to the House and the Senate. Marvell posted record sales but fell about 5%, Salesforce dropped more than 10% after hours on its forecast, and Snowflake fell 3.77% Thursday. On Friday Nvidia sank 7.81% to $138.81, then said its 10-Q would be late. SOXX still ended the week up 2.63%.",
+      "verdict": "Rough for Nvidia; chips up on the week",
+      "tone": "down"
+    }
+  ],
+  "levels": {
+    "name": "S&P 500",
+    "now": 7297.07,
+    "record": 7818.93,
+    "min": 6750,
+    "max": 7900,
+    "range": [
+      7269.2,
+      7427.36
+    ],
+    "marks": [
+      {
+        "value": 6883,
+        "label": "Nov 20 low, risk line",
+        "tone": "down"
+      },
+      {
+        "value": 7367,
+        "label": "200-day average",
+        "tone": "neutral"
+      },
+      {
+        "value": 7561,
+        "label": "50-day average, falling",
+        "tone": "neutral"
+      },
+      {
+        "value": 7818.93,
+        "label": "Record close",
+        "tone": "up"
+      }
+    ],
+    "note": "Per the Bull Bear Report, the index sits 1.0% below its 200-day at 7,367, which is still rising, and 3.5% below its falling 50-day at 7,561. RSI is 44.7, and a MACD buy signal from Dec 1 is intact. The report expects a choppy retest of the 200-day into the Fed; a close below the Nov 20 low of 6,882 is its risk line."
+  },
+  "sectors": {
+    "title": "Eight of 11 sectors rose, led by industrials; financials fell 1.24%",
+    "deck": "Eight sectors rose and three fell. Industrials led at +3.07%, followed by energy (+2.01%) and utilities (+1.55%). Materials, health care, communication services, real estate and technology each rose less than 1%, tech by just 0.41%. Financials fell 1.24%, the only sizable loss; staples (−0.06%) and consumer discretionary (−0.02%) were about flat.",
+    "flows": [
+      {
+        "label": "Small caps and breadth",
+        "value": "Russell 2000 +0.82%",
+        "tone": "up",
+        "note": "The equal-weight S&P 500 rose 0.64% while SPY slipped 0.03%, so the average stock beat the giants. On Friday the Nasdaq-100 fell 2.6% while the equal-weight index was flat, per the Bull Bear Report."
+      },
+      {
+        "label": "Chip stocks",
+        "value": "SOXX +2.63%",
+        "tone": "neutral",
+        "note": "SOXX reached 148.45 at its weekly high, then Friday’s AI selloff cut it to 137.60, with Nvidia, AMD and Broadcom each down about 8% that day. Only 36% of tech stocks are back above their 50-day averages, per Citadel Securities."
+      },
+      {
+        "label": "Yields, gold and oil",
+        "value": "10-year +8.6 bp",
+        "tone": "down",
+        "note": "The 10-year yield ended at 5.02%. Gold rose 3.95% to $3,783.30. Brent fell 3.99% to $91.63 while WTI was nearly flat (+0.08%) at $83.15."
+      },
+      {
+        "label": "Volatility",
+        "value": "VIX 21.67",
+        "tone": "neutral",
+        "note": "The VIX fell 8.99% on the week after dipping as low as 18.06, but jumped Friday from 18.46."
+      }
+    ],
+    "takeaway": "A rotation hidden under a flat index: industrials, energy and utilities did the lifting, the equal-weight index beat SPY, and tech barely gained. Chips swung hardest and still ended up. Financials, the one real loser, fell as the jobs data clouded the outlook for rates and loans, per PremarketDaily. Friday’s drop came from the AI giants, not from the whole market."
+  },
+  "big_money": {
+    "lag_note": "Congress has up to 45 days to report a trade; this week’s House filings cover trades from Nov 6 to Nov 24. Trump’s latest report covers September. 13F filings show holdings at Sep 30. ARK publishes daily; Burry posts in a paid newsletter, reported secondhand. These show past moves, not what is being bought today.",
+    "groups": [
+      {
+        "title": "Politicians",
+        "entries": [
+          {
+            "initials": "DT",
+            "who": "Donald Trump",
+            "role": "President",
+            "when": "Latest report released Nov 19, trades from September",
+            "moves": [
+              {
+                "side": "hold",
+                "text": "No new report this week"
+              }
+            ],
+            "detail": "The newest OGE filing is still the Nov 19 report of 751 trades dated Sep 1–24. No report covering October trades has appeared.",
+            "read": "Nothing new to read."
+          },
+          {
+            "initials": "NP",
+            "who": "Nancy Pelosi",
+            "role": "Rep., D-California",
+            "when": "Latest trade Oct 7",
+            "moves": [
+              {
+                "side": "hold",
+                "text": "No new filing this week"
+              }
+            ],
+            "detail": "Trackers still show the Oct 7 trade as her most recent, with nothing filed since.",
+            "read": "Nothing new to read."
+          },
+          {
+            "initials": "BK",
+            "who": "Bill Keating",
+            "role": "Rep., D-Massachusetts",
+            "when": "Largest trade Nov 6, reported this week",
+            "moves": [
+              {
+                "side": "sell",
+                "text": "JPM $15K–50K"
+              },
+              {
+                "side": "sell",
+                "text": "37 more sales"
+              }
+            ],
+            "detail": "His 38 trades, all sales, were most of the 50 House trades disclosed this week, 46 of them sales, per Unusual Whales. Only his largest, JPMorgan, was itemized.",
+            "read": "A big batch of selling, in small amounts."
+          },
+          {
+            "initials": "HH",
+            "who": "Harriet Hageman",
+            "role": "Rep., R-Wyoming",
+            "when": "Largest trade Nov 9, reported this week",
+            "moves": [
+              {
+                "side": "buy",
+                "text": "PEP $15K–50K (spouse)"
+              },
+              {
+                "side": "buy",
+                "text": "2 more buys"
+              },
+              {
+                "side": "sell",
+                "text": "5 sales"
+              }
+            ],
+            "detail": "Eight trades in all. PepsiCo was the most traded stock in the week’s House filings, appearing three times.",
+            "read": "Small and mixed, in staples."
+          },
+          {
+            "initials": "DD",
+            "who": "Debbie Dingell",
+            "role": "Rep., D-Michigan",
+            "when": "Traded Nov 23, reported this week",
+            "moves": [
+              {
+                "side": "sell",
+                "text": "KO $15K–50K"
+              }
+            ],
+            "detail": "Her only trade this week. Rep. David Taylor also reported three trades, the largest a Procter & Gamble sale of $1K–15K on Nov 24.",
+            "read": "Small; Coca-Cola also appears among Burry’s shorts."
+          }
+        ]
+      },
+      {
+        "title": "Investors and funds",
+        "entries": [
+          {
+            "initials": "MB",
+            "who": "Michael Burry",
+            "role": "Cassandra Unchained newsletter",
+            "when": "Trades Nov 25 and 27, posted Nov 30",
+            "moves": [
+              {
+                "side": "short",
+                "text": "AAPL, COST, KO, JPM"
+              },
+              {
+                "side": "short",
+                "text": "MS, APO, ARES, CTAS, GE, WCN"
+              },
+              {
+                "side": "buy",
+                "text": "Added: LULU, ADBE, MELI, MOH"
+              },
+              {
+                "side": "hold",
+                "text": "Cash 10%–15%"
+              }
+            ],
+            "detail": "He calls them the market’s “Generals,” stocks seen as safe that fail his 15% return hurdle. Apple, Apollo and Morgan Stanley are held as puts. The post is paywalled; details come from news reports, and no SEC filing confirms them. A week earlier he said he was almost fully long with about 25% cash.",
+            "read": "Betting against the safest giants. Lululemon, Adobe and Costco all report this week."
+          },
+          {
+            "initials": "CW",
+            "who": "Cathie Wood",
+            "role": "ARK Invest",
+            "when": "Traded Dec 3–4, published daily",
+            "moves": [
+              {
+                "side": "buy",
+                "text": "COIN ~$13.1M, Circle ~$13.0M"
+              },
+              {
+                "side": "buy",
+                "text": "ARKB bitcoin ETF ~$10.7M"
+              },
+              {
+                "side": "sell",
+                "text": "NET ~$25.5M over two days"
+              },
+              {
+                "side": "sell",
+                "text": "PLTR ~$8.3M, CRWD ~$4.4M"
+              },
+              {
+                "side": "sell",
+                "text": "AMZN ~$4.0M, SHOP ~$3.9M"
+              }
+            ],
+            "detail": "The crypto buys came Dec 3 as bitcoin slid; Rubrik (~$3M) was also sold that day. Amazon, Shopify and more Cloudflare and Palantir went Dec 4, with a small Beam Therapeutics buy. Values are estimates.",
+            "read": "Buying crypto stocks into the crash, selling software."
+          },
+          {
+            "initials": "LA",
+            "who": "Leopold Aschenbrenner",
+            "role": "Situational Awareness",
+            "when": "Letter reported Dec 1; last 13F at Sep 30",
+            "moves": [
+              {
+                "side": "sell",
+                "text": "Most stocks sold to Citadel after margin calls"
+              },
+              {
+                "side": "hold",
+                "text": "Plans to short again, with less borrowing"
+              }
+            ],
+            "detail": "A client letter reported by the Wall Street Journal says the fund lost 65% in the third quarter but was still up 88.5% for the year through Sep 30. No date is given for the sale to Citadel. The fund now says it accepts volatility but never existential risk.",
+            "read": "The forced selling is done; the book is smaller and more cautious."
+          },
+          {
+            "initials": "BH",
+            "who": "Berkshire Hathaway",
+            "role": "Greg Abel’s company",
+            "when": "Last 13F filed Nov 16",
+            "moves": [
+              {
+                "side": "hold",
+                "text": "No new trades disclosed"
+              }
+            ],
+            "detail": "We found no new filing this week. Coverage only re-reads its Q3 buys of Lennar, Delta, Bending Spoons and Macy’s.",
+            "read": "Nothing new to read."
+          },
+          {
+            "initials": "BA",
+            "who": "Bill Ackman",
+            "role": "Pershing Square",
+            "when": "Last 13F filed Nov 16",
+            "moves": [
+              {
+                "side": "hold",
+                "text": "No new trades disclosed"
+              }
+            ],
+            "detail": "No new filing. On X he said he is “positioned for a bull run as we finish 2026,” expects a 25 bp hike on Dec 9 and expects hedge funds to buy again after it, per TheStreet.",
+            "read": "A call, not a trade."
+          }
+        ]
+      }
+    ],
+    "overlaps": [
+      {
+        "name": "Coca-Cola",
+        "text": "Burry is short; Rep. Dingell sold $15K–50K on Nov 23."
+      },
+      {
+        "name": "JPMorgan",
+        "text": "Burry is short; it was Rep. Keating’s largest sale, $15K–50K on Nov 6."
+      },
+      {
+        "name": "Apple",
+        "text": "Burry holds puts; COO Sabih Khan’s $38.8M sale on Nov 27 shows in the insider table."
+      },
+      {
+        "name": "Palantir",
+        "text": "ARK sold about $8.3M on Dec 3–4; Burry still held puts as of Nov 25."
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Nvidia’s quarterly report will be late",
+      "body": "After Friday’s close Nvidia said its 10-Q would be late, due now Dec 9. It disclosed material weaknesses in its financial controls, saying senior management “failed to set an appropriate tone at the top,” and is re-checking some controlled shipments in Taiwan. The board is still probing Huang’s relationship with an ex-executive of Megaspeed, a customer suspected of smuggling chips to China.",
+      "tone": "down"
+    },
+    {
+      "headline": "An OpenAI report sank AI stocks Friday",
+      "body": "The Wall Street Journal reported that OpenAI’s annualized revenue had stalled near $50B, about 20% below its internal target. On Friday Nvidia fell 7.81% to $138.81, AMD 8.0%, Broadcom 7.8% and CoreWeave 12%, and the Nasdaq-100 lost 2.6%. OpenAI said its ad business is scaling rapidly.",
+      "tone": "down"
+    },
+    {
+      "headline": "Payrolls fell 6,000 in November",
+      "body": "Economists expected a gain of about 90,000. September and October were revised down a combined 78,000, and unemployment dipped to 4.0% because 178,000 people left the labor force. Other data ran hot: ISM manufacturing at 55.4 and services at 55.8 both beat forecasts, and jobless claims fell to 181,000, the lowest since 1969.",
+      "tone": "down"
+    },
+    {
+      "headline": "Record sales, falling stocks",
+      "body": "Marvell’s revenue rose 52% to a record $3.155B and it guided to $3.9B, but the stock fell about 5%. Salesforce posted record revenue of $11.6B and fell more than 10% after hours on a soft fourth-quarter forecast. Snowflake grew 43% but missed on earnings and cut its margin outlook; it closed Thursday down 3.77%.",
+      "tone": "down"
+    },
+    {
+      "headline": "Planes and cars lifted industrials",
+      "body": "FedEx ordered 16 Boeing cargo jets and GE Aerospace extended a supply deal with Hanwha, per PremarketDaily. Ford and GM also rose. GE Vernova fell 6.84% after Redburn cut it to neutral.",
+      "tone": "up"
+    },
+    {
+      "headline": "Weekend: tankers burn near Hormuz",
+      "body": "Iran’s Revolutionary Guards said Saturday that five tankers caught fire in the Strait of Hormuz while using a route Tehran deems off limits, and an India-flagged tanker was hit off Fujairah; its crew is safe. Brent still fell 3.99% on the week to $91.63, with diplomacy stalled and forecasters expecting a supply surplus in 2027.",
+      "tone": "down"
+    },
+    {
+      "headline": "A shutdown deadline Friday",
+      "body": "Government funding runs out Dec 11. Talks hinge on Democrats’ push to limit Iran war funding, and leaders are weighing one bundled bill with defense money. Senate Majority Leader Thune said acting in time needs bill text this weekend and votes this week.",
+      "tone": "down"
+    }
+  ],
+  "calendar": [
+    {
+      "day": "Mon 7",
+      "importance": 1,
+      "title": "Consumer expectations, Toll Brothers",
+      "body": "The New York Fed’s consumer expectations survey at 11am ET and October consumer credit at 3pm. Eli Lilly holds an investor day. Toll Brothers reports after the close.",
+      "key": false
+    },
+    {
+      "day": "Tue 8",
+      "importance": 2,
+      "title": "Fed meeting starts, SpaceX lockup ends",
+      "body": "Trade data and revised productivity at 8:30am ET. Lockup restrictions lift on part of SpaceX’s shares, up to about 797.6 million. AutoZone reports before the open; Synopsys and Lululemon after the close.",
+      "key": false
+    },
+    {
+      "day": "Wed 9",
+      "importance": 3,
+      "title": "Fed decision, Broadcom, Nvidia’s 10-Q",
+      "body": "The Fed decides at 2pm ET (9pm Israel) and Chair Warsh speaks at 2:30pm. Nvidia’s extended 10-Q deadline. Broadcom and Adobe report after the close; Micron’s $35.16B buyback becomes executable.",
+      "key": true
+    },
+    {
+      "day": "Thu 10",
+      "importance": 3,
+      "title": "November CPI, Costco",
+      "body": "CPI and jobless claims at 8:30am ET (3:30pm Israel). Ciena reports before the open and Costco after the close.",
+      "key": true
+    },
+    {
+      "day": "Fri 11",
+      "importance": 2,
+      "title": "Funding deadline, index rebalance",
+      "body": "Government funding expires at the end of the day. FTSE Russell rebalancing takes effect after the close. Fed speakers Goolsbee and Cook.",
+      "key": false
+    }
+  ],
+  "consensus": [
+    {
+      "report": "CPI, monthly",
+      "expected": "−0.1%",
+      "prior": "+0.4%",
+      "tone": "neutral"
+    },
+    {
+      "report": "Core CPI, monthly",
+      "expected": "+0.2%",
+      "prior": "+0.3%",
+      "tone": "neutral"
+    },
+    {
+      "report": "CPI, yearly",
+      "expected": "3.6%–3.7%",
+      "prior": "3.7% (Sep)",
+      "tone": "neutral"
+    },
+    {
+      "report": "Fed funds rate, upper bound",
+      "expected": "4.25%",
+      "prior": "4.00%",
+      "tone": "down"
+    }
+  ],
+  "consensus_note": "Monthly CPI: economists via JBizNews; Wells Fargo sees −0.2% and +0.17%, the Cleveland Fed nowcast −0.06% and +0.21%. Yearly: CBS cites 3.6%, others 3.7%; October had no yearly rate. Hike odds: Kalshi Friday, via the Bull Bear Report (CME FedWatch 95% to 100%). January: CME FedWatch via TheStreet.",
+  "fed_odds": [
+    {
+      "label": "25 bp hike at the Dec 9 decision",
+      "pct": 97
+    },
+    {
+      "label": "Another hike in January",
+      "pct": 68
+    }
+  ],
+  "further": "Further out: Oracle reports Dec 14 and November PPI is due Dec 15.",
+  "crypto": {
+    "headline": "Bitcoin crashed 24% in a week, below $45,000",
+    "deck": "Bitcoin fell 24.2% to $45,358 by Friday’s close, touched about $41,000 Saturday and traded near $43,600 early Sunday. A Dec 3 US push for post-quantum cryptography fed fears for bitcoin’s security, though no compromise has been found. Spot ETFs lost about $1.80B on the week.",
+    "map": {
+      "min": 36000,
+      "max": 78000,
+      "marks": [
+        {
+          "value": 41000,
+          "label": "Weekend low, about $41K",
+          "tone": "down"
+        },
+        {
+          "value": 50000,
+          "label": "$50K, broken Dec 4",
+          "tone": "neutral"
+        },
+        {
+          "value": 52462,
+          "label": "Realized price",
+          "tone": "neutral"
+        },
+        {
+          "value": 69169,
+          "label": "50-day (200-day at $70.7K)",
+          "tone": "neutral"
+        },
+        {
+          "value": 75424,
+          "label": "Strategy’s average cost",
+          "tone": "neutral"
+        }
+      ],
+      "zone": {
+        "from": 45700,
+        "to": 47900,
+        "label": "Resistance zone"
+      }
+    },
+    "stats": [
+      {
+        "label": "Spot ETF net flow, Nov 30–Dec 4",
+        "value": "~−$1.80B",
+        "tone": "down",
+        "note": "Dec 2 brought the only inflow, $190.2M; Dec 3 lost $715.6M and Dec 4 $535.7M, per Farside. BlackRock’s IBIT lost about $1.54B. November outflows were about $6.2B, a monthly record."
+      },
+      {
+        "label": "Strategy, Nov 23–29",
+        "value": "+1,195 BTC",
+        "tone": "neutral",
+        "note": "Bought for $71.5M at about $59,842, per its Nov 30 filing. Its 852,500 BTC cost an average $75,424. The stock fell 9.24% Friday to $64.40, and no December buys had been disclosed."
+      },
+      {
+        "label": "Liquidations",
+        "value": "$3.65B in 24 hours",
+        "tone": "down",
+        "note": "Per CoinGlass, into Friday. Glassnode ranks Thursday and Friday among the 10 largest long liquidations since 2020, and realized losses hit about $4B on Dec 3, a daily record."
+      }
+    ],
+    "signal": "Daily RSI is about 13, deeply oversold, per TokenPost, and the crypto Fear & Greed index is 8. Support is about $41,000, then $38,700. Resistance is about $45,700, then $47,900 and the realized price near $52,500. The 50- and 200-day averages sit near $69,200 and $70,700."
+  },
+  "bottom_line": [
+    {
+      "title": "The Fed on Wednesday",
+      "body": "A 25 bp hike to 4.00%–4.25% is about 97% priced, so the news is in the projections and Chair Warsh’s press conference. Wells Fargo expects the 2027 median dot to rise to 4.375%, which would read as hawkish; CME FedWatch had a further January hike near 68% after the jobs report."
+    },
+    {
+      "title": "CPI on Thursday",
+      "body": "Economists expect November prices to fall 0.1% on cheaper gasoline, with core up 0.2%, after +0.4% and +0.3% in October. The Bull Bear Report says a repeat of October’s numbers would harden expectations of more hikes."
+    },
+    {
+      "title": "7,367 above, 6,883 below",
+      "body": "The S&P 500 closed at 7,297.07, 1.0% under its 200-day at 7,367, after holding above it for three sessions. The Bull Bear Report expects a choppy retest into the Fed and keeps the Nov 20 low near 6,882 as its risk line. Nvidia’s delayed 10-Q is due Wednesday, the day Broadcom reports."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bull Bear Report: week of December 4, 2026",
+      "url": "https://lanceroberts.substack.com/p/bull-bear-report-week-of-december"
+    },
+    {
+      "title": "Openbook: US stock market weekly recap, Dec 4",
+      "url": "https://www.openbookanalytics.com/news/insights/us-stock-market-weekly-recap-2026-12-04"
+    },
+    {
+      "title": "PremarketDaily: industrials surge while financials lead losers",
+      "url": "https://premarketdaily.com/2026/12/05/week-in-review-industrials-surge-while-financials-lead-sp-500-losers/"
+    },
+    {
+      "title": "Motley Fool: Nvidia sinks 8% as SEC filing fears spark a chip selloff",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+    },
+    {
+      "title": "TechCrunch: in new SEC filing, Nvidia faults its own bosses",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "title": "GazeWire: Fed decision, Broadcom earnings, Nvidia fallout",
+      "url": "https://gazewire.com/economy/capital-markets/fed-rate-decision-broadcom-earnings-and-nvidia-fallout-dominate-week-ahead"
+    },
+    {
+      "title": "Fortune: OpenAI revenue stagnates, report says",
+      "url": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+    },
+    {
+      "title": "CBS News: US shed 6,000 jobs in November",
+      "url": "https://cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate"
+    },
+    {
+      "title": "TheStreet: November jobs report reshapes the 2027 outlook",
+      "url": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs"
+    },
+    {
+      "title": "JBizNews: Fed set to raise rates this week",
+      "url": "https://jbiznews.com/fed-set-to-raise-rates-this-week-as-inflation-runs-near-4-and-hiring-stalls/"
+    },
+    {
+      "title": "Yardeni: economic week ahead, Dec 7–11",
+      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-7-11/"
+    },
+    {
+      "title": "FXStreet (Wells Fargo): economics week ahead",
+      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612041927"
+    },
+    {
+      "title": "Continuum Economics: November CPI preview",
+      "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+    },
+    {
+      "title": "Regards of Wall Street: stock market week ahead, Dec 7–11",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+    },
+    {
+      "title": "TradingKey: the week ahead, Fed, CPI, Broadcom, SpaceX lockup",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey"
+    },
+    {
+      "title": "StockTitan: earnings calendar, week of Dec 7",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+      "title": "BLS: December 2026 release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "title": "Morgan Downey: commodity news, Dec 5",
+      "url": "https://commoditynews.morgandowney.com/news/2026-12-05"
+    },
+    {
+      "title": "Free Malaysia Today: Iran says 5 tankers catch fire in Hormuz",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/06/iran-says-5-tankers-catch-fire-in-strait-of-hormuz"
+    },
+    {
+      "title": "Yahoo News (AP): Congress struggles over Iran war funding",
+      "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
+    },
+    {
+      "title": "Unusual Whales: House members disclosed 50 trades this week",
+      "url": "https://unusualwhales.com/news/congress-stock-trades-this-week-2026-12-04"
+    },
+    {
+      "title": "GetSignal: Donald Trump trades",
+      "url": "https://getsignal.finance/president/donald-trump"
+    },
+    {
+      "title": "Capitol Markets: Nancy Pelosi stock trades",
+      "url": "https://capitolmarkets.org/research/nancy-pelosi-stock-trades"
+    },
+    {
+      "title": "24/7 Wall St.: Michael Burry shorted Coca-Cola",
+      "url": "https://247wallst.com/investing/2026/12/01/michael-burry-just-shorted-coca-cola-a-stock-warren-buffett-has-held-for-more-than-35-years-the-big-short-investor-says-even-wall-streets-safest-stocks-are-too-expensive/"
+    },
+    {
+      "title": "Unusual Whales: Burry shorting Apple, Coca-Cola, JPMorgan, Costco",
+      "url": "https://unusualwhales.com/news/michael-burry-shorting-apple-coca-cola-jpmorgan-costco-generals"
+    },
+    {
+      "title": "Crypto Briefing: Burry shifts to a mostly long stance",
+      "url": "https://cryptobriefing.com/michael-burry-shifts-predominantly-long-portfolio/"
+    },
+    {
+      "title": "Yahoo Finance: ARK buys $37M of crypto stocks and a bitcoin ETF",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-wood-ark-buys-37-200606597.html"
+    },
+    {
+      "title": "Investing.com: ARK sells Amazon and Shopify, buys Beam",
+      "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-and-shopify-stock-buys-beam-therapeutics-93CH-5068434"
+    },
+    {
+      "title": "Motley Fool: Situational Awareness thesis after a 65% loss",
+      "url": "https://www.fool.com/investing/2026/12/01/after-65-loss-situational-awareness-q3-leopold-aschenbrenner-issued-stunning-investment-thesis/"
+    },
+    {
+      "title": "Beinsure: Berkshire buys four stocks",
+      "url": "https://beinsure.com/news/berkshire-hathaway-buys-2-4-bn-in-4-stocks-as-greg-abel-shifts-strategy/"
+    },
+    {
+      "title": "TheStreet: Bill Ackman’s December prediction",
+      "url": "https://www.thestreet.com/investing/stocks/bill-ackman-makes-bold-stock-market-prediction-for-december"
+    },
+    {
+      "title": "CEO Economy: why bitcoin crashed below $45,000",
+      "url": "https://ceoeconomy.com/article/bitcoin-crash-quantum-fears-etf-outflows-strategy-treasuries"
+    },
+    {
+      "title": "TokenPost: bitcoin trades at $43,558",
+      "url": "https://www.tokenpost.com/news/investing/69665"
+    },
+    {
+      "title": "SecureShift: bitcoin price analysis, Dec 6",
+      "url": "https://secureshift.io/blog/bitcoin-price-analysis-december-6-2026"
+    }
+  ],
+  "he": {
+    "title": "שבוע שטוח, יום שישי מכוער: הדיווח המאוחר של אנבידיה וירידה במשרות החזירו את ה-S&P 500 אל מתחת לממוצע ל-200 יום",
+    "deck": "ה-S&P 500 סיים את השבוע ב-7,297.07 נקודות, ירידה של 0.01%, אחרי שננעל מעל הממוצע הנע ל-200 יום בימים שלישי עד חמישי. יום שישי מחק את זה: דיווח על קיפאון בהכנסות של OpenAI, אובדן מפתיע של 6,000 משרות וצניחה של 7.8% באנבידיה הפילו את המדד ב-1.5%, ואחרי הנעילה הודיעה אנבידיה שהדוח הרבעוני שלה יתעכב. שמונה מתוך 11 הסקטורים עלו. הביטקוין צנח ב-24.2%. בהמשך: הפד ביום רביעי, כשהעלאת ריבית מתומחרת בסיכוי של כ-97%, ומדד המחירים לצרכן לנובמבר ביום חמישי.",
+    "tldr": [
+      {
+        "label": "מה השתנה",
+        "text": "ה-S&P 500 ירד ב-0.01% ל-7,297.07 נקודות. הוא חזר אל מעל הממוצע ל-200 יום ביום שלישי, החזיק שם עד יום חמישי, ואיבד אותו בירידה של 1.5% ביום שישי. שמונה מתוך 11 הסקטורים עלו, בהובלת התעשייה (עלייה של 3.07%); הפיננסים ירדו ב-1.24%. אנבידיה ירדה בשבוע ב-7.8% והביטקוין ב-24.2%."
+      },
+      {
+        "label": "מה הלאה",
+        "text": "הפד יחליט ביום רביעי ב-14:00 שעון ניו יורק, כשהעלאה של 25 נ״ב מתומחרת בסיכוי של כ-97%; ברודקום ואדובי ידווחו באותו ערב, ובאותו יום מגיע גם מועד הדוח הרבעוני הנדחה של אנבידיה. מדד המחירים לצרכן לנובמבר יתפרסם ביום חמישי ב-8:30 בבוקר שעון ניו יורק. תקציב הממשל נגמר ביום שישי."
+      },
+      {
+        "label": "מי קונה",
+        "text": "מייקל ברי חשף הימורים נגד 10 מניות ענק ״בטוחות״, ביניהן אפל, קוסטקו, קוקה-קולה וג׳יי.פי מורגן. ARK קנתה את קוינבייס, סירקל וקרן סל על ביטקוין בתוך הקריסה, ומכרה את קלאודפלייר ופלנטיר. 46 מתוך 50 העסקאות שדיווחו חברי בית הנבחרים היו מכירות. טראמפ, פלוסי, ברקשייר ואקמן: אין חדש."
+      }
+    ],
+    "scorecard": [
+      {
+        "call": "התעסוקה ביום שישי",
+        "outcome": "מספר המשרות ירד ב-6,000, מול צפי לתוספת של כ-90 אלף, והנתונים לספטמבר ולאוקטובר עודכנו כלפי מטה ב-78 אלף משרות יחד. שיעור האבטלה ירד ל-4.0% רק משום שכוח העבודה הצטמק. העלאת הריבית בדצמבר נשארה מתומחרת (97% ב-Kalshi ביום שישי), ולפי CME FedWatch הסיכוי להעלאה נוספת בינואר עומד על כ-68%.",
+        "verdict": "החטאה גדולה; ההעלאה עדיין מתומחרת"
+      },
+      {
+        "call": "7,354 למעלה, 6,883 למטה",
+        "outcome": "המדד ננעל מעל הממוצע ל-200 יום ביום שלישי, ב-7,404.20, והחזיק שם שלושה ימי מסחר, עם שיא של 7,427.36. הוא לא התקרב ל-7,600. הירידה של 1.5% ביום שישי החזירה אותו ל-7,297.07, מתחת לממוצע ל-200 יום, שעומד עכשיו על 7,367. קו הסיכון ב-6,883 לא נבחן; השפל השבועי היה 7,269.20.",
+        "verdict": "נכבש, ואבד ביום שישי"
+      },
+      {
+        "call": "השבבים מול הקונגרס והדוחות",
+        "outcome": "הואנג העיד בבית הנבחרים ובסנאט. מארוול דיווחה על הכנסות שיא אבל ירדה בכ-5%, סיילספורס צנחה ביותר מ-10% במסחר המאוחר בגלל התחזית, וסנופלייק ירדה ב-3.77% ביום חמישי. ביום שישי צללה אנבידיה ב-7.81% ל-138.81 דולר, ואז הודיעה שהדוח הרבעוני שלה יתעכב. ועדיין, SOXX סיימה את השבוע בעלייה של 2.63%.",
+        "verdict": "קשה לאנבידיה; השבבים עלו בשבוע"
+      }
+    ],
+    "levels": {
+      "name": "מדד S&P 500",
+      "marks": [
+        {
+          "label": "שפל 20 בנובמבר, קו הסיכון"
+        },
+        {
+          "label": "ממוצע 200"
+        },
+        {
+          "label": "ממוצע 50, יורד"
+        },
+        {
+          "label": "נעילת שיא"
+        }
+      ],
+      "note": "לפי ה-Bull Bear Report, המדד נסחר 1.0% מתחת לממוצע ל-200 יום, ב-7,367, שעדיין עולה, ו-3.5% מתחת לממוצע ל-50 יום, היורד, ב-7,561. ה-RSI עומד על 44.7, ואות הקנייה של ה-MACD מ-1 בדצמבר עדיין בתוקף. הדוח צופה בדיקה חוזרת ותנודתית של הממוצע ל-200 יום לקראת הפד; נעילה מתחת לשפל 20 בנובמבר, 6,882, היא קו הסיכון שלו."
+    },
+    "sectors": {
+      "title": "שמונה מתוך 11 הסקטורים עלו בהובלת התעשייה; הפיננסים ירדו ב-1.24%",
+      "deck": "שמונה סקטורים עלו ושלושה ירדו. התעשייה הובילה עם עלייה של 3.07%, ואחריה האנרגיה (2.01%) והתשתיות (1.55%). חומרי הגלם, הבריאות, שירותי התקשורת, הנדל״ן והטכנולוגיה עלו כל אחד בפחות מ-1%, הטכנולוגיה רק ב-0.41%. הפיננסים ירדו ב-1.24%, הירידה המשמעותית היחידה; הצריכה הבסיסית (ירידה של 0.06%) והצריכה המחזורית (ירידה של 0.02%) כמעט לא זזו.",
+      "flows": [
+        {
+          "label": "המניות הקטנות ורוחב השוק",
+          "value": "ראסל 2000 +0.82%",
+          "note": "ה-S&P 500 שווה המשקל עלה ב-0.64%, ואילו SPY ירדה ב-0.03%, כך שהמניה הממוצעת הכתה את הענקיות. ביום שישי ירד הנאסד״ק 100 ב-2.6%, בזמן שהמדד שווה המשקל לא זז, לפי ה-Bull Bear Report."
+        },
+        {
+          "label": "מניות השבבים",
+          "value": "SOXX +2.63%",
+          "note": "SOXX הגיעה ל-148.45 בשיא השבוע, ואז גל המכירות במניות ה-AI ביום שישי הוריד אותה ל-137.60, כשאנבידיה, AMD וברודקום ירדו כל אחת בכ-8% באותו יום. רק 36% ממניות הטכנולוגיה חזרו אל מעל הממוצע ל-50 יום, לפי סיטדל סקיוריטיז."
+        },
+        {
+          "label": "תשואות, זהב ונפט",
+          "value": "10 שנים +8.6 נ״ב",
+          "note": "התשואה ל-10 שנים סיימה ב-5.02%. הזהב עלה ב-3.95% ל-3,783.30 דולר. הברנט ירד ב-3.99% ל-91.63 דולר, ואילו ה-WTI כמעט לא זז (עלייה של 0.08%) וסיים ב-83.15 דולר."
+        },
+        {
+          "label": "תנודתיות",
+          "value": "VIX 21.67",
+          "note": "מדד ה-VIX ירד בשבוע ב-8.99%, אחרי שירד עד 18.06, אבל קפץ ביום שישי מ-18.46."
+        }
+      ],
+      "takeaway": "רוטציה שמתחבאת מתחת למדד שטוח: התעשייה, האנרגיה והתשתיות עשו את העבודה, המדד שווה המשקל הכה את SPY, והטכנולוגיה כמעט לא עלתה. השבבים זזו בחדות הרבה ביותר ועדיין סיימו בעלייה. הפיננסים, המפסידים האמיתיים היחידים, ירדו כשנתוני התעסוקה העיבו על תחזית הריבית והאשראי, לפי PremarketDaily. הירידה ביום שישי הגיעה מענקיות ה-AI, לא מהשוק כולו."
+    },
+    "big_money": {
+      "lag_note": "לחברי הקונגרס יש עד 45 יום לדווח על עסקה; הדיווחים של בית הנבחרים השבוע מכסים עסקאות מ-6 עד 24 בנובמבר. הדוח האחרון של טראמפ מכסה את ספטמבר. דוחות 13F מציגים אחזקות ל-30 בספטמבר. ARK מפרסמת מדי יום; ברי כותב בניוזלטר בתשלום, והפרטים מגיעים מדיווחים משניים. אלה מהלכים מהעבר, לא מה שנקנה היום.",
+      "groups": [
+        {
+          "title": "פוליטיקאים",
+          "entries": [
+            {
+              "who": "דונלד טראמפ",
+              "role": "נשיא ארה״ב",
+              "when": "הדוח האחרון פורסם ב-19 בנובמבר, עסקאות מספטמבר",
+              "moves": [
+                {
+                  "text": "אין דוח חדש השבוע"
+                }
+              ],
+              "detail": "הדיווח העדכני ביותר למשרד האתיקה הממשלתי הוא עדיין הדוח מ-19 בנובמבר על 751 עסקאות מ-1 עד 24 בספטמבר. דוח על עסקאות אוקטובר עוד לא פורסם.",
+              "read": "אין חדש."
+            },
+            {
+              "who": "ננסי פלוסי",
+              "role": "חברת בית הנבחרים, דמוקרטית מקליפורניה",
+              "when": "העסקה האחרונה ב-7 באוקטובר",
+              "moves": [
+                {
+                  "text": "אין דיווח חדש השבוע"
+                }
+              ],
+              "detail": "אתרי המעקב עדיין מציגים את העסקה מ-7 באוקטובר כאחרונה שלה, בלי דיווח מאז.",
+              "read": "אין חדש."
+            },
+            {
+              "who": "ביל קיטינג",
+              "role": "חבר בית הנבחרים, דמוקרטי ממסצ׳וסטס",
+              "when": "העסקה הגדולה ב-6 בנובמבר, דווח השבוע",
+              "moves": [
+                {
+                  "text": "JPM $15K–50K"
+                },
+                {
+                  "text": "עוד 37 מכירות"
+                }
+              ],
+              "detail": "38 העסקאות שלו, כולן מכירות, היו רוב 50 העסקאות שדיווחו חברי בית הנבחרים השבוע, מהן 46 מכירות, לפי Unusual Whales. רק הגדולה שבהן, ג׳יי.פי מורגן, פורטה.",
+              "read": "צרור גדול של מכירות, בסכומים קטנים."
+            },
+            {
+              "who": "הרייט הייגמן",
+              "role": "חברת בית הנבחרים, רפובליקנית מוויומינג",
+              "when": "העסקה הגדולה ב-9 בנובמבר, דווח השבוע",
+              "moves": [
+                {
+                  "text": "PEP $15K–50K (בן הזוג)"
+                },
+                {
+                  "text": "עוד 2 קניות"
+                },
+                {
+                  "text": "5 מכירות"
+                }
+              ],
+              "detail": "שמונה עסקאות בסך הכול. פפסיקו הייתה המניה הנסחרת ביותר בדיווחים של בית הנבחרים השבוע, עם שלוש הופעות.",
+              "read": "קטן ומעורב, במניות צריכה בסיסית."
+            },
+            {
+              "who": "דבי דינגל",
+              "role": "חברת בית הנבחרים, דמוקרטית ממישיגן",
+              "when": "עסקה ב-23 בנובמבר, דווח השבוע",
+              "moves": [
+                {
+                  "text": "KO $15K–50K"
+                }
+              ],
+              "detail": "העסקה היחידה שלה השבוע. חבר בית הנבחרים דייוויד טיילור דיווח גם הוא על שלוש עסקאות, הגדולה שבהן מכירה של פרוקטר אנד גמבל בהיקף של בין אלף ל-15 אלף דולר ב-24 בנובמבר.",
+              "read": "קטן; קוקה-קולה מופיעה גם בשורטים של ברי."
+            }
+          ]
+        },
+        {
+          "title": "משקיעים וקרנות",
+          "entries": [
+            {
+              "who": "מייקל ברי",
+              "role": "הניוזלטר Cassandra Unchained",
+              "when": "עסקאות ב-25 וב-27 בנובמבר, פורסם ב-30 בנובמבר",
+              "moves": [
+                {
+                  "text": "AAPL, COST, KO, JPM"
+                },
+                {
+                  "text": "MS, APO, ARES, CTAS, GE, WCN"
+                },
+                {
+                  "text": "הגדיל: LULU, ADBE, MELI, MOH"
+                },
+                {
+                  "text": "מזומן 10%–15%"
+                }
+              ],
+              "detail": "הוא מכנה אותן ״הגנרלים״ של השוק, מניות שנחשבות בטוחות אבל לא עוברות את רף התשואה שלו, 15%. על אפל, אפולו ומורגן סטנלי ההימור הוא באופציות פוט. הפוסט נעול למנויים; הפרטים מגיעים מדיווחים בתקשורת, ואין דיווח ל-SEC שמאשר אותם. שבוע קודם לכן אמר שהוא כמעט כולו בלונג, עם כ-25% במזומן.",
+              "read": "מהמר נגד הענקיות הבטוחות ביותר. לולולמון, אדובי וקוסטקו ידווחו כולן השבוע."
+            },
+            {
+              "who": "קתי ווד",
+              "role": "ARK Invest",
+              "when": "עסקאות ב-3 וב-4 בדצמבר, מתפרסם מדי יום",
+              "moves": [
+                {
+                  "text": "COIN ~$13.1M, סירקל ~$13.0M"
+                },
+                {
+                  "text": "קרן הביטקוין ARKB ~$10.7M"
+                },
+                {
+                  "text": "NET ~$25.5M ביומיים"
+                },
+                {
+                  "text": "PLTR ~$8.3M, CRWD ~$4.4M"
+                },
+                {
+                  "text": "AMZN ~$4.0M, SHOP ~$3.9M"
+                }
+              ],
+              "detail": "קניות הקריפטו בוצעו ב-3 בדצמבר, בזמן שהביטקוין ירד; באותו יום נמכרה גם רובריק (כ-3 מיליון דולר). אמזון, שופיפיי ועוד קלאודפלייר ופלנטיר נמכרו ב-4 בדצמבר, לצד קנייה קטנה של בים תרפיוטיקס. הסכומים הם הערכות.",
+              "read": "קונה מניות קריפטו בתוך הקריסה, מוכרת תוכנה."
+            },
+            {
+              "who": "לאופולד אשנברנר",
+              "role": "Situational Awareness",
+              "when": "המכתב דווח ב-1 בדצמבר; דוח 13F אחרון ל-30 בספטמבר",
+              "moves": [
+                {
+                  "text": "רוב המניות נמכרו לסיטדל אחרי קריאות למרג׳ין"
+                },
+                {
+                  "text": "מתכנן לחזור לשורט, עם פחות מינוף"
+                }
+              ],
+              "detail": "לפי מכתב ללקוחות שדווח בוול סטריט ג׳ורנל, הקרן הפסידה 65% ברבעון השלישי, אבל עדיין הייתה בעלייה של 88.5% מתחילת השנה ועד 30 בספטמבר. אין תאריך למכירה לסיטדל. הקרן אומרת עכשיו שהיא מוכנה לתנודתיות, אבל לעולם לא לסיכון קיומי.",
+              "read": "המכירה הכפויה כבר מאחור; התיק קטן וזהיר יותר."
+            },
+            {
+              "who": "ברקשייר האת׳וויי",
+              "role": "החברה של גרג אייבל",
+              "when": "דוח 13F אחרון הוגש ב-16 בנובמבר",
+              "moves": [
+                {
+                  "text": "לא דווחו עסקאות חדשות"
+                }
+              ],
+              "detail": "לא מצאנו דיווח חדש השבוע. הסיקור רק חוזר לקניות של הרבעון השלישי: לנאר, דלתא, בנדינג ספונס ומייסי׳ס.",
+              "read": "אין חדש."
+            },
+            {
+              "who": "ביל אקמן",
+              "role": "פרשינג סקוור",
+              "when": "דוח 13F אחרון הוגש ב-16 בנובמבר",
+              "moves": [
+                {
+                  "text": "לא דווחו עסקאות חדשות"
+                }
+              ],
+              "detail": "אין דיווח חדש. ב-X כתב שהוא ״ממוצב לריצה שורית בסיום 2026״, צופה העלאה של 25 נ״ב ב-9 בדצמבר ומעריך שקרנות הגידור יחזרו לקנות אחריה, לפי TheStreet.",
+              "read": "תחזית, לא עסקה."
+            }
+          ]
+        }
+      ],
+      "overlaps": [
+        {
+          "name": "קוקה-קולה",
+          "text": "ברי בשורט; חברת בית הנבחרים דינגל מכרה בהיקף של בין 15 אלף ל-50 אלף דולר ב-23 בנובמבר."
+        },
+        {
+          "name": "ג׳יי.פי מורגן",
+          "text": "ברי בשורט; זו הייתה המכירה הגדולה של חבר בית הנבחרים קיטינג, בהיקף של בין 15 אלף ל-50 אלף דולר ב-6 בנובמבר."
+        },
+        {
+          "name": "אפל",
+          "text": "ברי מחזיק אופציות פוט; המכירה של סמנכ״ל התפעול Sabih Khan בכ-38.8 מיליון דולר ב-27 בנובמבר מופיעה בטבלת בעלי העניין."
+        },
+        {
+          "name": "פלנטיר",
+          "text": "ARK מכרה בכ-8.3 מיליון דולר ב-3 וב-4 בדצמבר; ברי עדיין החזיק פוטים נכון ל-25 בנובמבר."
+        }
+      ]
+    },
+    "news": [
+      {
+        "headline": "הדוח הרבעוני של אנבידיה יתעכב",
+        "body": "אחרי הנעילה ביום שישי הודיעה אנבידיה שהדוח הרבעוני שלה יתעכב, ויוגש עד 9 בדצמבר. היא דיווחה על חולשות מהותיות בבקרה הפיננסית שלה, וכתבה שההנהלה הבכירה ״לא קבעה טון מתאים מלמעלה״, והיא בודקת מחדש משלוחים מפוקחים בטייוואן. הדירקטוריון עדיין חוקר את הקשר של הואנג עם מנהלת לשעבר במגהספיד, לקוחה שחשודה בהברחת שבבים לסין."
+      },
+      {
+        "headline": "דיווח על OpenAI הפיל את מניות ה-AI ביום שישי",
+        "body": "הוול סטריט ג׳ורנל דיווח שקצב ההכנסות השנתי של OpenAI נתקע סביב 50 מיליארד דולר, כ-20% מתחת ליעד הפנימי. ביום שישי ירדה אנבידיה ב-7.81% ל-138.81 דולר, AMD ב-8.0%, ברודקום ב-7.8% וקורוויב ב-12%, והנאסד״ק 100 איבד 2.6%. OpenAI אמרה שעסקי הפרסום שלה גדלים מהר."
+      },
+      {
+        "headline": "מספר המשרות ירד ב-6,000 בנובמבר",
+        "body": "הכלכלנים ציפו לתוספת של כ-90 אלף משרות. הנתונים לספטמבר ולאוקטובר עודכנו כלפי מטה ב-78 אלף יחד, ושיעור האבטלה ירד ל-4.0% משום ש-178 אלף איש יצאו מכוח העבודה. נתונים אחרים היו חמים: מדד ה-ISM התעשייתי עמד על 55.4 ומדד השירותים על 55.8, שניהם מעל התחזיות, ותביעות האבטלה ירדו ל-181 אלף, הרמה הנמוכה ביותר מאז 1969."
+      },
+      {
+        "headline": "הכנסות שיא, מניות יורדות",
+        "body": "ההכנסות של מארוול עלו ב-52% לשיא של 3.155 מיליארד דולר והתחזית עומדת על 3.9 מיליארד, אבל המניה ירדה בכ-5%. סיילספורס דיווחה על הכנסות שיא של 11.6 מיליארד דולר וצנחה ביותר מ-10% במסחר המאוחר בגלל תחזית חלשה לרבעון הרביעי. סנופלייק צמחה ב-43% אבל החטיאה ברווח והורידה את תחזית שיעור הרווח; היא ננעלה ביום חמישי בירידה של 3.77%."
+      },
+      {
+        "headline": "מטוסים ומכוניות הרימו את התעשייה",
+        "body": "פדקס הזמינה 16 מטוסי מטען של בואינג, ו-GE אירוספייס האריכה הסכם אספקה עם האנווה, לפי PremarketDaily. גם פורד וג׳נרל מוטורס עלו. GE ורנובה ירדה ב-6.84% אחרי שרדברן הורידה את ההמלצה עליה לניטרלית."
+      },
+      {
+        "headline": "בסוף השבוע: מכליות בוערות ליד הורמוז",
+        "body": "משמרות המהפכה של איראן הודיעו ביום שבת שחמש מכליות עלו באש במצר הורמוז כשהשתמשו בנתיב שטהרן אוסרת עליו, ומכלית בדגל הודו נפגעה מול פוג׳ירה; הצוות שלה בשלום. ובכל זאת, הברנט ירד בשבוע ב-3.99% ל-91.63 דולר, כשהמגעים הדיפלומטיים תקועים והחזאים צופים עודף היצע ב-2027."
+      },
+      {
+        "headline": "מועד סגירת הממשל ביום שישי",
+        "body": "תקציב הממשל נגמר ב-11 בדצמבר. המגעים תלויים בדרישת הדמוקרטים להגביל את המימון למלחמה באיראן, וההנהגה שוקלת חבילת חקיקה אחת שתכלול גם תקציב ביטחון. מנהיג הרוב בסנאט ג׳ון ת׳ון אמר שכדי לעמוד במועד צריך נוסח חוק בסוף השבוע והצבעות השבוע."
+      }
+    ],
+    "calendar": [
+      {
+        "day": "שני 7",
+        "title": "ציפיות הצרכנים, טול ברדרס",
+        "body": "סקר ציפיות הצרכנים של הפד של ניו יורק ב-11:00 שעון ניו יורק, ונתוני האשראי הצרכני לאוקטובר ב-15:00. אלי לילי מקיימת יום משקיעים. טול ברדרס תדווח אחרי הנעילה."
+      },
+      {
+        "day": "שלישי 8",
+        "title": "ישיבת הפד נפתחת, נעילת ספייס-אקס מסתיימת",
+        "body": "נתוני הסחר והפריון המעודכן ב-8:30 בבוקר שעון ניו יורק. מגבלות המכירה מוסרות מחלק ממניות ספייס-אקס, עד כ-797.6 מיליון מניות. אוטוזון תדווח לפני הפתיחה; סינופסיס ולולולמון אחרי הנעילה."
+      },
+      {
+        "day": "רביעי 9",
+        "title": "החלטת הפד, ברודקום, הדוח של אנבידיה",
+        "body": "הפד יחליט ב-14:00 שעון ניו יורק (21:00 שעון ישראל), והיו״ר קווין וורש ידבר ב-14:30. המועד המוארך לדוח הרבעוני של אנבידיה. ברודקום ואדובי ידווחו אחרי הנעילה; תוכנית הרכישה העצמית של מיקרון, בהיקף 35.16 מיליארד דולר, נכנסת לשלב הביצוע."
+      },
+      {
+        "day": "חמישי 10",
+        "title": "מדד המחירים לנובמבר, קוסטקו",
+        "body": "מדד המחירים לצרכן ותביעות האבטלה ב-8:30 בבוקר שעון ניו יורק (15:30 שעון ישראל). סיינה תדווח לפני הפתיחה וקוסטקו אחרי הנעילה."
+      },
+      {
+        "day": "שישי 11",
+        "title": "מועד התקציב, איזון המדדים",
+        "body": "תקציב הממשל פג בסוף היום. האיזון של FTSE Russell נכנס לתוקף אחרי הנעילה. נאומים של חברי הפד גולסבי וקוק."
+      }
+    ],
+    "consensus": [
+      {
+        "report": "מדד המחירים לצרכן, חודשי",
+        "expected": "−0.1%",
+        "prior": "+0.4%"
+      },
+      {
+        "report": "מדד הליבה, חודשי",
+        "expected": "+0.2%",
+        "prior": "+0.3%"
+      },
+      {
+        "report": "מדד המחירים לצרכן, שנתי",
+        "expected": "3.6%–3.7%",
+        "prior": "3.7% (ספטמבר)"
+      },
+      {
+        "report": "ריבית הפד, הגבול העליון",
+        "expected": "4.25%",
+        "prior": "4.00%"
+      }
+    ],
+    "consensus_note": "המדד החודשי: כלכלנים, דרך JBizNews; וולס פארגו צופה ירידה של 0.2% ועלייה של 0.17% בליבה, ומודל החיזוי של הפד של קליבלנד ירידה של 0.06% ועלייה של 0.21%. המדד השנתי: CBS מצטטת 3.6%, אחרים 3.7%; לאוקטובר לא פורסם שיעור שנתי. הסיכוי להעלאה: Kalshi ביום שישי, דרך ה-Bull Bear Report (ב-CME FedWatch בין 95% ל-100%). ינואר: CME FedWatch, דרך TheStreet.",
+    "fed_odds": [
+      {
+        "label": "העלאה של 25 נ״ב בהחלטה ב-9 בדצמבר"
+      },
+      {
+        "label": "העלאה נוספת בינואר"
+      }
+    ],
+    "further": "בהמשך: אורקל תדווח ב-14 בדצמבר, ומדד המחירים ליצרן לנובמבר יתפרסם ב-15 בדצמבר.",
+    "crypto": {
+      "headline": "הביטקוין קרס ב-24% בשבוע, אל מתחת ל-45,000 דולר",
+      "deck": "הביטקוין צנח ב-24.2% ל-45,358 דולר עד נעילת יום שישי, נגע בכ-41,000 דולר ביום שבת ונסחר סביב 43,600 דולר מוקדם ביום ראשון. קריאה אמריקאית מ-3 בדצמבר לעבור להצפנה עמידה למחשבים קוונטיים הציתה חששות לביטחון הביטקוין, אף שלא נמצאה כל פריצה. מקרנות הסל יצאו כ-1.80 מיליארד דולר בשבוע.",
+      "map": {
+        "marks": [
+          {
+            "label": "שפל סוף השבוע, כ-41 אלף"
+          },
+          {
+            "label": "50 אלף, נשבר ב-4 בדצמבר"
+          },
+          {
+            "label": "המחיר הממומש"
+          },
+          {
+            "label": "ממוצע 50 (ממוצע 200 ב-70.7 אלף)"
+          },
+          {
+            "label": "העלות הממוצעת של סטרטג׳י"
+          }
+        ],
+        "zone": {
+          "label": "אזור התנגדות"
+        }
+      },
+      "stats": [
+        {
+          "label": "תזרים נטו בקרנות הסל, מ-30 בנובמבר עד 4 בדצמבר",
+          "value": "~−$1.80B",
+          "note": "ב-2 בדצמבר נרשמה כניסת הכספים היחידה, 190.2 מיליון דולר; ב-3 בדצמבר יצאו 715.6 מיליון וב-4 בדצמבר 535.7 מיליון, לפי Farside. מ-IBIT של בלקרוק יצאו כ-1.54 מיליארד דולר. היציאות בנובמבר הגיעו לכ-6.2 מיליארד דולר, שיא חודשי."
+        },
+        {
+          "label": "סטרטג׳י, בין 23 ל-29 בנובמבר",
+          "value": "+1,195 BTC",
+          "note": "נקנו ב-71.5 מיליון דולר, במחיר ממוצע של כ-59,842 דולר, לפי הדיווח שלה מ-30 בנובמבר. עלות 852,500 הביטקוינים שלה היא 75,424 דולר בממוצע. המניה ירדה ביום שישי ב-9.24% ל-64.40 דולר, ולא דווחו קניות בדצמבר."
+        },
+        {
+          "label": "חיסולים",
+          "value": "$3.65B ב-24 שעות",
+          "note": "לפי CoinGlass, עד יום שישי. לפי Glassnode, ימי חמישי ושישי הם בין עשרת חיסולי הלונג הגדולים מאז 2020, וההפסדים הממומשים הגיעו לכ-4 מיליארד דולר ב-3 בדצמבר, שיא יומי."
+        }
+      ],
+      "signal": "לפי TokenPost, ה-RSI היומי עומד על כ-13, מכירת יתר עמוקה, ומדד הפחד והחמדנות של הקריפטו עומד על 8. התמיכה סביב 41,000 דולר, ואחריה 38,700. ההתנגדות סביב 45,700 דולר, ואחריה 47,900 והמחיר הממומש סביב 52,500. הממוצעים ל-50 ול-200 יום נמצאים סביב 69,200 ו-70,700 דולר."
+    },
+    "bottom_line": [
+      {
+        "title": "הפד ביום רביעי",
+        "body": "העלאה של 25 נ״ב לטווח של בין 4.00% ל-4.25% מתומחרת בסיכוי של כ-97%, ולכן החדשות יהיו בתחזיות ובמסיבת העיתונאים של היו״ר וורש. וולס פארגו צופה שחציון תחזיות הריבית ל-2027 יעלה ל-4.375%, מה שייקרא כניצי; לפי CME FedWatch, הסיכוי להעלאה נוספת בינואר עמד על כ-68% אחרי דוח התעסוקה."
+      },
+      {
+        "title": "מדד המחירים ביום חמישי",
+        "body": "הכלכלנים צופים שהמחירים בנובמבר ירדו ב-0.1% בזכות הדלק הזול, ושמדד הליבה יעלה ב-0.2%, אחרי עליות של 0.4% ו-0.3% באוקטובר. לפי ה-Bull Bear Report, חזרה על נתוני אוקטובר תחזק את הציפיות להעלאות נוספות."
+      },
+      {
+        "title": "7,367 למעלה, 6,883 למטה",
+        "body": "ה-S&P 500 ננעל ב-7,297.07, 1.0% מתחת לממוצע ל-200 יום ב-7,367, אחרי שהחזיק מעליו שלושה ימי מסחר. ה-Bull Bear Report צופה בדיקה חוזרת ותנודתית לקראת הפד, וקו הסיכון שלו נשאר שפל 20 בנובמבר, סביב 6,882. הדוח הרבעוני הנדחה של אנבידיה צפוי ביום רביעי, היום שבו מדווחת ברודקום."
+      }
+    ]
+  },
+  "numbers": {
+    "generated_at": "2026-12-05T15:42:36+00:00",
+    "week_ending": "2026-12-04",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "date": "2026-12-04",
+        "close": 7297.07,
+        "prev_close": 7297.49,
+        "week_pct": -0.01,
+        "week_high": 7427.36,
+        "week_low": 7269.2
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "date": "2026-12-04",
+        "close": 24186.78,
+        "prev_close": 24129.5,
+        "week_pct": 0.24,
+        "week_high": 24865.43,
+        "week_low": 24063.13
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow",
+        "date": "2026-12-04",
+        "close": 50760.79,
+        "prev_close": 50774.94,
+        "week_pct": -0.03,
+        "week_high": 51429.33,
+        "week_low": 50641.45
+      },
+      {
+        "symbol": "^RUT",
+        "name": "Russell 2000",
+        "date": "2026-12-04",
+        "close": 2772.91,
+        "prev_close": 2750.3,
+        "week_pct": 0.82,
+        "week_high": 2791.6,
+        "week_low": 2738.27
+      }
+    ],
+    "equal_weight": {
+      "rsp_week_pct": 0.64,
+      "spy_week_pct": -0.03
+    },
+    "sectors": [
+      {
+        "symbol": "XLK",
+        "name": "Technology",
+        "date": "2026-12-04",
+        "close": 160.81,
+        "prev_close": 160.15,
+        "week_pct": 0.41,
+        "week_high": 168.36,
+        "week_low": 160.15,
+        "weight": 33
+      },
+      {
+        "symbol": "XLF",
+        "name": "Financials",
+        "date": "2026-12-04",
+        "close": 56.45,
+        "prev_close": 57.16,
+        "week_pct": -1.24,
+        "week_high": 57.56,
+        "week_low": 56.03,
+        "weight": 13
+      },
+      {
+        "symbol": "XLY",
+        "name": "Consumer Discretionary",
+        "date": "2026-12-04",
+        "close": 119.95,
+        "prev_close": 119.97,
+        "week_pct": -0.02,
+        "week_high": 121.82,
+        "week_low": 119.36,
+        "weight": 10
+      },
+      {
+        "symbol": "XLC",
+        "name": "Communication Services",
+        "date": "2026-12-04",
+        "close": 108.03,
+        "prev_close": 107.48,
+        "week_pct": 0.51,
+        "week_high": 111.35,
+        "week_low": 107.23,
+        "weight": 10
+      },
+      {
+        "symbol": "XLV",
+        "name": "Health Care",
+        "date": "2026-12-04",
+        "close": 185.38,
+        "prev_close": 184.2,
+        "week_pct": 0.64,
+        "week_high": 186.2,
+        "week_low": 180.56,
+        "weight": 9
+      },
+      {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "date": "2026-12-04",
+        "close": 170.65,
+        "prev_close": 165.56,
+        "week_pct": 3.07,
+        "week_high": 173.04,
+        "week_low": 165.57,
+        "weight": 8
+      },
+      {
+        "symbol": "XLP",
+        "name": "Consumer Staples",
+        "date": "2026-12-04",
+        "close": 92.62,
+        "prev_close": 92.68,
+        "week_pct": -0.06,
+        "week_high": 93.75,
+        "week_low": 90.18,
+        "weight": 5
+      },
+      {
+        "symbol": "XLE",
+        "name": "Energy",
+        "date": "2026-12-04",
+        "close": 62.91,
+        "prev_close": 61.67,
+        "week_pct": 2.01,
+        "week_high": 64.24,
+        "week_low": 62.19,
+        "weight": 3
+      },
+      {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "date": "2026-12-04",
+        "close": 44.41,
+        "prev_close": 43.73,
+        "week_pct": 1.55,
+        "week_high": 44.91,
+        "week_low": 43.34,
+        "weight": 2.5
+      },
+      {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "date": "2026-12-04",
+        "close": 44.36,
+        "prev_close": 44.14,
+        "week_pct": 0.5,
+        "week_high": 44.44,
+        "week_low": 43.27,
+        "weight": 2
+      },
+      {
+        "symbol": "XLB",
+        "name": "Materials",
+        "date": "2026-12-04",
+        "close": 52.59,
+        "prev_close": 52.15,
+        "week_pct": 0.84,
+        "week_high": 52.96,
+        "week_low": 51.34,
+        "weight": 2
+      }
+    ],
+    "semis": {
+      "symbol": "SOXX",
+      "name": "Semiconductors",
+      "date": "2026-12-04",
+      "close": 137.6,
+      "prev_close": 134.07,
+      "week_pct": 2.63,
+      "week_high": 148.45,
+      "week_low": 136.26
+    },
+    "rates": {
+      "us10y": {
+        "symbol": "^TNX",
+        "name": "10-year Treasury yield",
+        "date": "2026-12-04",
+        "close": 5.022,
+        "week_change_bp": 8.6,
+        "week_high": 5.097
+      }
+    },
+    "vix": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "date": "2026-12-04",
+      "close": 21.67,
+      "prev_close": 23.81,
+      "week_pct": -8.99,
+      "week_high": 24.08,
+      "week_low": 18.06
+    },
+    "commodities": [
+      {
+        "symbol": "CL=F",
+        "name": "WTI oil",
+        "date": "2026-12-04",
+        "close": 83.15,
+        "prev_close": 83.08,
+        "week_pct": 0.08,
+        "week_high": 88.09,
+        "week_low": 81.65
+      },
+      {
+        "symbol": "BZ=F",
+        "name": "Brent oil",
+        "date": "2026-12-04",
+        "close": 91.63,
+        "prev_close": 95.44,
+        "week_pct": -3.99,
+        "week_high": 96.83,
+        "week_low": 90.0
+      },
+      {
+        "symbol": "GC=F",
+        "name": "Gold",
+        "date": "2026-12-04",
+        "close": 3783.3,
+        "prev_close": 3639.6,
+        "week_pct": 3.95,
+        "week_high": 3821.8,
+        "week_low": 3594.8
+      }
+    ],
+    "crypto": {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "date": "2026-12-04",
+      "close": 45358.29,
+      "prev_close": 59866.37,
+      "week_pct": -24.23,
+      "week_high": 61417.12,
+      "week_low": 41949.04
+    },
+    "insiders": {
+      "window": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "top_buys": [
+        {
+          "symbol": "HOOD",
+          "insider": "Meyer Malka",
+          "role": "Director",
+          "action": "Buy",
+          "value": 14996970,
+          "shares": 240500,
+          "price": 62.36,
+          "date": "2026-11-25",
+          "filed": "2026-11-30",
+          "plan": false,
+          "others": []
+        },
+        {
+          "symbol": "COHR",
+          "insider": "Stephen G Pagliuca",
+          "role": "Director",
+          "action": "Buy",
+          "value": 2201294,
+          "shares": 11250,
+          "price": 195.67,
+          "date": "2026-11-25",
+          "filed": "2026-11-30",
+          "plan": false,
+          "others": []
+        },
+        {
+          "symbol": "TEAM",
+          "insider": "Michael Cannon-Brookes",
+          "role": "CEO, Co-Founder",
+          "action": "Buy",
+          "value": 2000185,
+          "shares": 13400,
+          "price": 149.27,
+          "date": "2026-11-27",
+          "filed": "2026-11-30",
+          "plan": true,
+          "others": []
+        },
+        {
+          "symbol": "TEAM",
+          "insider": "Michael Cannon-Brookes",
+          "role": "CEO, Co-Founder",
+          "action": "Buy",
+          "value": 1952926,
+          "shares": 13400,
+          "price": 145.74,
+          "date": "2026-11-30",
+          "filed": "2026-12-01",
+          "plan": true,
+          "others": []
+        },
+        {
+          "symbol": "HSIC",
+          "insider": "William K Daniel",
+          "role": "Director",
+          "action": "Buy",
+          "value": 833130,
+          "shares": 10000,
+          "price": 83.31,
+          "date": "2026-12-03",
+          "filed": "2026-12-04",
+          "plan": false,
+          "others": []
+        },
+        {
+          "symbol": "ETN",
+          "insider": "Andrea Trabacchin",
+          "role": "See Remarks below.",
+          "action": "Buy",
+          "value": 504256,
+          "shares": 1650,
+          "price": 305.61,
+          "date": "2026-11-25",
+          "filed": "2026-11-30",
+          "plan": false,
+          "others": []
+        }
+      ],
+      "top_sells": [
+        {
+          "symbol": "MRNA",
+          "insider": "Stephen Hoge",
+          "role": "President",
+          "action": "Sell",
+          "value": 220161180,
+          "shares": 917431,
+          "price": 239.98,
+          "date": "2026-12-03",
+          "filed": "2026-12-04",
+          "plan": true,
+          "others": []
+        },
+        {
+          "symbol": "ANET",
+          "insider": "Jayshree Ullal",
+          "role": "CEO and Chairperson",
+          "action": "Sell",
+          "value": 59897244,
+          "shares": 300636,
+          "price": 199.24,
+          "date": "2026-12-02",
+          "filed": "2026-12-04",
+          "plan": true,
+          "others": []
+        },
+        {
+          "symbol": "ABNB",
+          "insider": "Brian Chesky",
+          "role": "CEO and Chairman",
+          "action": "Sell",
+          "value": 44242530,
+          "shares": 242310,
+          "price": 182.59,
+          "date": "2026-12-01",
+          "filed": "2026-12-03",
+          "plan": true,
+          "others": []
+        },
+        {
+          "symbol": "APH",
+          "insider": "Luc Walter",
+          "role": "President, HES Division",
+          "action": "Sell",
+          "value": 42918467,
+          "shares": 568460,
+          "price": 75.5,
+          "date": "2026-11-30",
+          "filed": "2026-11-30",
+          "plan": false,
+          "others": []
+        },
+        {
+          "symbol": "ALAB",
+          "insider": "Manuel Alba",
+          "role": "Director",
+          "action": "Sell",
+          "value": 41456977,
+          "shares": 183000,
+          "price": 226.54,
+          "date": "2026-12-01",
+          "filed": "2026-12-03",
+          "plan": true,
+          "others": []
+        },
+        {
+          "symbol": "AAPL",
+          "insider": "Sabih Khan",
+          "role": "COO",
+          "action": "Sell",
+          "value": 38810200,
+          "shares": 110000,
+          "price": 352.82,
+          "date": "2026-11-27",
+          "filed": "2026-11-30",
+          "plan": false,
+          "others": []
+        }
+      ]
+    },
+    "notes": "Sector weights are approximate S&P 500 weights used only to size heatmap tiles."
+  }
+}
