@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T04:28:19+00:00",
+  "generated_at": "2026-12-08T05:43:16+00:00",
   "market": {
     "state": "closed",
-    "session_open": "2026-12-07T14:30:00+00:00",
-    "session_close": "2026-12-07T21:00:00+00:00",
+    "session_open": "2026-12-08T14:30:00+00:00",
+    "session_close": "2026-12-08T21:00:00+00:00",
     "as_of": "2026-12-07T21:00:00+00:00",
     "session_date": "2026-12-07"
   },
@@ -159,9 +159,9 @@
   "fear_greed": {
     "score": 32.0,
     "rating": "fear",
-    "as_of": "2026-12-07T23:59:50+00:00",
-    "previous_close": 39.8,
-    "previous_1_week": 30.0
+    "as_of": "2026-12-08T01:00:00+00:00",
+    "previous_close": 32.0,
+    "previous_1_week": 32.5
   },
   "sector_breakout": [
     {
