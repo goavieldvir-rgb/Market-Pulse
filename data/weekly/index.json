@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "week_of": "2026-12-14",
+      "label": "Dec 14–18, 2026",
+      "title": "A Fed hike and AI-financing fears sink the S&P 500 3.16%, with 10 of 11 sectors down",
+      "published": "2026-12-13",
+      "file": "data/weekly/2026-12-14.json",
+      "title_he": "העלאת ריבית ופחד ממימון ה-AI הפילו את ה-S&P 500 ב-3.16%, ו-10 מתוך 11 הסקטורים ירדו"
+    },
+    {
       "week_of": "2026-12-07",
       "label": "Dec 7–11, 2026",
       "title": "A flat week, an ugly Friday: Nvidia’s late filing and a jobs drop push the S&P 500 back under its 200-day",
