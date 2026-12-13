@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:19:16+00:00",
+  "generated_at": "2026-12-13T19:30:05+00:00",
   "week_ending": "2026-12-11",
   "indices": [
     {
@@ -215,11 +215,11 @@
       "symbol": "BZ=F",
       "name": "Brent oil",
       "date": "2026-12-11",
-      "close": 84.77,
+      "close": 83.04,
       "prev_close": 91.63,
-      "week_pct": -7.49,
+      "week_pct": -9.37,
       "week_high": 93.48,
-      "week_low": 83.74
+      "week_low": 82.02
     },
     {
       "symbol": "GC=F",
