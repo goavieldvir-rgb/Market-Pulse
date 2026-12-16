@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T08:05:58+00:00",
+  "generated_at": "2026-12-16T08:56:23+00:00",
   "market": {
-    "state": "closed",
+    "state": "pre",
     "session_open": "2026-12-16T14:30:00+00:00",
     "session_close": "2026-12-16T21:00:00+00:00",
     "as_of": "2026-12-15T21:00:00+00:00",
@@ -45,21 +45,21 @@
   },
   "vix": {
     "symbol": "^VIX",
-    "date": "2026-12-15",
-    "close": 25.4,
+    "date": "2026-12-16",
+    "close": 24.41,
     "prev_close": 24.61,
-    "change_pct": 3.21,
-    "in_session": false,
-    "close_from_quote": true,
-    "as_of": "2026-12-15T21:15:01+00:00",
+    "change_pct": -0.81,
+    "in_session": true,
+    "close_from_quote": false,
+    "as_of": "2026-12-16T08:41:16+00:00",
     "sma150": 18.01,
-    "distance_from_sma150_pct": 40.99,
+    "distance_from_sma150_pct": 35.55,
     "streak_direction": "green",
-    "streak_count": 2,
-    "streak_through": "2026-12-15",
-    "return_5d_pct": 16.35,
-    "return_20d_pct": -0.24,
-    "percentile_1y": 91.7
+    "streak_count": 1,
+    "streak_through": "2026-12-14",
+    "return_5d_pct": 11.82,
+    "return_20d_pct": -4.12,
+    "percentile_1y": 88.9
   },
   "sectors": {
     "XLP": {
