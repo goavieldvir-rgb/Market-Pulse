@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:21:39+00:00",
+  "generated_at": "2026-12-17T22:52:05+00:00",
   "market": {
     "state": "closed",
     "session_open": "2026-12-17T14:30:00+00:00",
@@ -10,19 +10,19 @@
   "spy": {
     "symbol": "SPY",
     "date": "2026-12-17",
-    "close": 719.05,
+    "close": 719.14,
     "prev_close": 696.15,
-    "change_pct": 3.29,
+    "change_pct": 3.3,
     "in_session": false,
     "close_from_quote": false,
     "as_of": "2026-12-17T21:00:00+00:00",
     "sma150": 751.24,
-    "distance_from_sma150_pct": -4.29,
+    "distance_from_sma150_pct": -4.27,
     "streak_direction": "green",
     "streak_count": 2,
     "streak_through": "2026-12-17",
-    "return_5d_pct": 2.21,
-    "return_20d_pct": -1.53,
+    "return_5d_pct": 2.22,
+    "return_20d_pct": -1.51,
     "percentile_1y": 40.6
   },
   "qqq": {
@@ -46,20 +46,20 @@
   "vix": {
     "symbol": "^VIX",
     "date": "2026-12-17",
-    "close": 20.26,
+    "close": 20.38,
     "prev_close": 23.77,
-    "change_pct": -14.77,
-    "in_session": true,
+    "change_pct": -14.26,
+    "in_session": false,
     "close_from_quote": false,
-    "as_of": "2026-12-17T21:06:31+00:00",
+    "as_of": "2026-12-17T21:15:01+00:00",
     "sma150": 18.07,
-    "distance_from_sma150_pct": 12.12,
+    "distance_from_sma150_pct": 12.78,
     "streak_direction": "red",
-    "streak_count": 1,
-    "streak_through": "2026-12-16",
-    "return_5d_pct": -22.76,
-    "return_20d_pct": -28.76,
-    "percentile_1y": 76.2
+    "streak_count": 2,
+    "streak_through": "2026-12-17",
+    "return_5d_pct": -22.3,
+    "return_20d_pct": -28.34,
+    "percentile_1y": 77.0
   },
   "sectors": {
     "XLP": {
@@ -139,27 +139,27 @@
     "SPY": {
       "symbol": "SPY",
       "date": "2026-12-17",
-      "close": 719.05,
+      "close": 719.14,
       "prev_close": 696.15,
-      "change_pct": 3.29,
+      "change_pct": 3.3,
       "in_session": false,
       "close_from_quote": false,
       "as_of": "2026-12-17T21:00:00+00:00",
       "sma150": 751.24,
-      "distance_from_sma150_pct": -4.29,
+      "distance_from_sma150_pct": -4.27,
       "streak_direction": "green",
       "streak_count": 2,
       "streak_through": "2026-12-17",
-      "return_5d_pct": 2.21,
-      "return_20d_pct": -1.53,
+      "return_5d_pct": 2.22,
+      "return_20d_pct": -1.51,
       "percentile_1y": 40.6
     },
-    "rsp_minus_spy_20d_pct": 0.2
+    "rsp_minus_spy_20d_pct": 0.18
   },
   "fear_greed": {
     "score": 32.0,
     "rating": "fear",
-    "as_of": "2026-12-17T21:08:50+00:00",
+    "as_of": "2026-12-17T22:35:45+00:00",
     "previous_close": 22.6,
     "previous_1_week": 24.5
   },
