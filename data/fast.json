@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T01:02:22+00:00",
+  "generated_at": "2026-12-18T06:41:37+00:00",
   "market": {
     "state": "closed",
-    "session_open": "2026-12-17T14:30:00+00:00",
-    "session_close": "2026-12-17T21:00:00+00:00",
+    "session_open": "2026-12-18T14:30:00+00:00",
+    "session_close": "2026-12-18T21:00:00+00:00",
     "as_of": "2026-12-17T21:00:00+00:00",
     "session_date": "2026-12-17"
   },
@@ -14,7 +14,7 @@
     "prev_close": 696.15,
     "change_pct": 3.3,
     "in_session": false,
-    "close_from_quote": true,
+    "close_from_quote": false,
     "as_of": "2026-12-17T21:00:00+00:00",
     "sma150": 751.24,
     "distance_from_sma150_pct": -4.27,
@@ -32,7 +32,7 @@
     "prev_close": 638.94,
     "change_pct": 4.45,
     "in_session": false,
-    "close_from_quote": true,
+    "close_from_quote": false,
     "as_of": "2026-12-17T21:00:00+00:00",
     "sma150": 705.91,
     "distance_from_sma150_pct": -5.46,
@@ -69,7 +69,7 @@
       "prev_close": 87.72,
       "change_pct": 0.34,
       "in_session": false,
-      "close_from_quote": true,
+      "close_from_quote": false,
       "as_of": "2026-12-17T21:00:00+00:00",
       "sma150": 85.95,
       "distance_from_sma150_pct": 2.41,
@@ -87,7 +87,7 @@
       "prev_close": 41.96,
       "change_pct": 1.81,
       "in_session": false,
-      "close_from_quote": true,
+      "close_from_quote": false,
       "as_of": "2026-12-17T21:00:00+00:00",
       "sma150": 43.44,
       "distance_from_sma150_pct": -1.66,
@@ -105,7 +105,7 @@
       "prev_close": 113.33,
       "change_pct": 1.79,
       "in_session": false,
-      "close_from_quote": true,
+      "close_from_quote": false,
       "as_of": "2026-12-17T21:00:00+00:00",
       "sma150": 115.75,
       "distance_from_sma150_pct": -0.34,
@@ -125,7 +125,7 @@
       "prev_close": 208.96,
       "change_pct": 1.73,
       "in_session": false,
-      "close_from_quote": true,
+      "close_from_quote": false,
       "as_of": "2026-12-17T21:00:00+00:00",
       "sma150": 214.39,
       "distance_from_sma150_pct": -0.85,
@@ -143,7 +143,7 @@
       "prev_close": 696.15,
       "change_pct": 3.3,
       "in_session": false,
-      "close_from_quote": true,
+      "close_from_quote": false,
       "as_of": "2026-12-17T21:00:00+00:00",
       "sma150": 751.24,
       "distance_from_sma150_pct": -4.27,
@@ -159,9 +159,9 @@
   "fear_greed": {
     "score": 32.0,
     "rating": "fear",
-    "as_of": "2026-12-17T23:59:52+00:00",
-    "previous_close": 22.6,
-    "previous_1_week": 24.5
+    "as_of": "2026-12-18T01:00:00+00:00",
+    "previous_close": 32.0,
+    "previous_1_week": 27.8
   },
   "sector_breakout": [
     {
