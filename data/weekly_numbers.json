@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:20:51+00:00",
+  "generated_at": "2026-12-20T10:24:14+00:00",
   "week_ending": "2026-12-18",
   "indices": [
     {
@@ -205,20 +205,20 @@
       "symbol": "CL=F",
       "name": "WTI oil",
       "date": "2026-12-18",
-      "close": 81.25,
+      "close": 80.69,
       "prev_close": 77.2,
-      "week_pct": 5.25,
-      "week_high": 82.15,
+      "week_pct": 4.52,
+      "week_high": 82.05,
       "week_low": 75.57
     },
     {
       "symbol": "BZ=F",
       "name": "Brent oil",
       "date": "2026-12-18",
-      "close": 90.02,
+      "close": 87.8,
       "prev_close": 84.77,
-      "week_pct": 6.19,
-      "week_high": 90.66,
+      "week_pct": 3.57,
+      "week_high": 89.72,
       "week_low": 82.6
     },
     {
