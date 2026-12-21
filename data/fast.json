@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:20:28+00:00",
+  "generated_at": "2026-12-21T21:53:07+00:00",
   "market": {
     "state": "closed",
     "session_open": "2026-12-21T14:30:00+00:00",
@@ -46,20 +46,20 @@
   "vix": {
     "symbol": "^VIX",
     "date": "2026-12-21",
-    "close": 16.95,
+    "close": 17.0,
     "prev_close": 17.39,
-    "change_pct": -2.53,
-    "in_session": true,
+    "change_pct": -2.24,
+    "in_session": false,
     "close_from_quote": false,
-    "as_of": "2026-12-21T21:05:16+00:00",
+    "as_of": "2026-12-21T21:15:01+00:00",
     "sma150": 18.07,
-    "distance_from_sma150_pct": -6.2,
+    "distance_from_sma150_pct": -5.93,
     "streak_direction": "red",
-    "streak_count": 3,
-    "streak_through": "2026-12-18",
-    "return_5d_pct": -31.13,
-    "return_20d_pct": -36.33,
-    "percentile_1y": 41.7
+    "streak_count": 4,
+    "streak_through": "2026-12-21",
+    "return_5d_pct": -30.92,
+    "return_20d_pct": -36.14,
+    "percentile_1y": 42.1
   },
   "sectors": {
     "XLP": {
@@ -101,19 +101,19 @@
     "XLY": {
       "symbol": "XLY",
       "date": "2026-12-21",
-      "close": 117.51,
+      "close": 117.54,
       "prev_close": 117.67,
-      "change_pct": -0.14,
+      "change_pct": -0.11,
       "in_session": false,
       "close_from_quote": false,
       "as_of": "2026-12-21T21:00:00+00:00",
       "sma150": 115.77,
-      "distance_from_sma150_pct": 1.5,
+      "distance_from_sma150_pct": 1.53,
       "streak_direction": "red",
       "streak_count": 1,
       "streak_through": "2026-12-21",
-      "return_5d_pct": 1.8,
-      "return_20d_pct": 4.49,
+      "return_5d_pct": 1.83,
+      "return_20d_pct": 4.52,
       "percentile_1y": 60.2
     }
   },
@@ -157,9 +157,9 @@
     "rsp_minus_spy_20d_pct": -2.5
   },
   "fear_greed": {
-    "score": 40.1,
+    "score": 40.2,
     "rating": "fear",
-    "as_of": "2026-12-21T21:09:43+00:00",
+    "as_of": "2026-12-21T21:04:27+00:00",
     "previous_close": 38.6,
     "previous_1_week": 25.8
   },
@@ -167,11 +167,11 @@
     {
       "symbol": "XLK",
       "name": "Technology",
-      "close": 168.57,
-      "change_pct": 0.18,
-      "return_5d_pct": 10.04,
-      "return_20d_pct": 13.13,
-      "distance_from_sma150_pct": -6.82
+      "close": 168.59,
+      "change_pct": 0.19,
+      "return_5d_pct": 10.05,
+      "return_20d_pct": 13.14,
+      "distance_from_sma150_pct": -6.81
     },
     {
       "symbol": "XLC",
@@ -185,11 +185,11 @@
     {
       "symbol": "XLE",
       "name": "Energy",
-      "close": 60.54,
-      "change_pct": 0.82,
-      "return_5d_pct": 3.88,
-      "return_20d_pct": 0.05,
-      "distance_from_sma150_pct": -0.81
+      "close": 60.55,
+      "change_pct": 0.83,
+      "return_5d_pct": 3.89,
+      "return_20d_pct": 0.07,
+      "distance_from_sma150_pct": -0.8
     },
     {
       "symbol": "XLI",
@@ -203,20 +203,20 @@
     {
       "symbol": "XLF",
       "name": "Financials",
-      "close": 54.94,
-      "change_pct": 0.05,
-      "return_5d_pct": 2.39,
-      "return_20d_pct": 0.68,
-      "distance_from_sma150_pct": -1.18
+      "close": 54.95,
+      "change_pct": 0.07,
+      "return_5d_pct": 2.4,
+      "return_20d_pct": 0.7,
+      "distance_from_sma150_pct": -1.16
     },
     {
       "symbol": "XLY",
       "name": "Consumer Discretionary",
-      "close": 117.51,
-      "change_pct": -0.14,
-      "return_5d_pct": 1.8,
-      "return_20d_pct": 4.49,
-      "distance_from_sma150_pct": 1.5
+      "close": 117.54,
+      "change_pct": -0.11,
+      "return_5d_pct": 1.83,
+      "return_20d_pct": 4.52,
+      "distance_from_sma150_pct": 1.53
     },
     {
       "symbol": "XLU",
@@ -239,11 +239,11 @@
     {
       "symbol": "XLV",
       "name": "Health Care",
-      "close": 178.08,
-      "change_pct": 0.02,
-      "return_5d_pct": -0.18,
-      "return_20d_pct": 0.47,
-      "distance_from_sma150_pct": 5.48
+      "close": 178.06,
+      "change_pct": 0.01,
+      "return_5d_pct": -0.19,
+      "return_20d_pct": 0.46,
+      "distance_from_sma150_pct": 5.47
     },
     {
       "symbol": "XLB",
@@ -266,10 +266,10 @@
   ],
   "sector_rotation": {
     "defensive_avg_return_5d_pct": -0.18,
-    "cyclical_return_5d_pct": 1.8,
-    "defensive_minus_cyclical_5d_pct": -1.98,
+    "cyclical_return_5d_pct": 1.83,
+    "defensive_minus_cyclical_5d_pct": -2.02,
     "defensive_avg_return_20d_pct": -1.59,
-    "cyclical_return_20d_pct": 4.49,
-    "defensive_minus_cyclical_20d_pct": -6.08
+    "cyclical_return_20d_pct": 4.52,
+    "defensive_minus_cyclical_20d_pct": -6.11
   }
 }
