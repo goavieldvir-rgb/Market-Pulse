@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:12:03+00:00",
+  "generated_at": "2026-12-23T21:59:37+00:00",
   "market": {
     "state": "closed",
     "session_open": "2026-12-23T14:30:00+00:00",
@@ -10,9 +10,9 @@
   "spy": {
     "symbol": "SPY",
     "date": "2026-12-23",
-    "close": 734.46,
+    "close": 734.44,
     "prev_close": 731.48,
-    "change_pct": 0.41,
+    "change_pct": 0.4,
     "in_session": false,
     "close_from_quote": false,
     "as_of": "2026-12-23T21:00:00+00:00",
@@ -46,74 +46,74 @@
   "vix": {
     "symbol": "^VIX",
     "date": "2026-12-23",
-    "close": 15.82,
+    "close": 15.68,
     "prev_close": 17.0,
-    "change_pct": -6.94,
-    "in_session": true,
+    "change_pct": -7.76,
+    "in_session": false,
     "close_from_quote": false,
-    "as_of": "2026-12-23T20:56:46+00:00",
-    "sma150": 18.07,
-    "distance_from_sma150_pct": -12.43,
+    "as_of": "2026-12-23T21:15:01+00:00",
+    "sma150": 18.06,
+    "distance_from_sma150_pct": -13.2,
     "streak_direction": "red",
-    "streak_count": 4,
-    "streak_through": "2026-12-21",
-    "return_5d_pct": -37.72,
-    "return_20d_pct": -39.98,
-    "percentile_1y": 22.2
+    "streak_count": 5,
+    "streak_through": "2026-12-23",
+    "return_5d_pct": -38.27,
+    "return_20d_pct": -40.52,
+    "percentile_1y": 20.6
   },
   "sectors": {
     "XLP": {
       "symbol": "XLP",
       "date": "2026-12-23",
-      "close": 88.38,
+      "close": 88.37,
       "prev_close": 87.26,
-      "change_pct": 1.28,
+      "change_pct": 1.27,
       "in_session": false,
       "close_from_quote": false,
-      "as_of": "2026-12-23T20:59:59+00:00",
+      "as_of": "2026-12-23T21:00:00+00:00",
       "sma150": 86.0,
-      "distance_from_sma150_pct": 2.76,
+      "distance_from_sma150_pct": 2.75,
       "streak_direction": "green",
       "streak_count": 1,
       "streak_through": "2026-12-23",
-      "return_5d_pct": 0.55,
-      "return_20d_pct": -2.21,
+      "return_5d_pct": 0.53,
+      "return_20d_pct": -2.22,
       "percentile_1y": 83.2
     },
     "XLU": {
       "symbol": "XLU",
       "date": "2026-12-23",
-      "close": 43.34,
+      "close": 43.35,
       "prev_close": 42.84,
-      "change_pct": 1.17,
+      "change_pct": 1.19,
       "in_session": false,
       "close_from_quote": false,
-      "as_of": "2026-12-23T20:59:58+00:00",
+      "as_of": "2026-12-23T21:00:00+00:00",
       "sma150": 43.42,
-      "distance_from_sma150_pct": -0.19,
+      "distance_from_sma150_pct": -0.17,
       "streak_direction": "green",
       "streak_count": 1,
       "streak_through": "2026-12-23",
-      "return_5d_pct": 3.46,
-      "return_20d_pct": 0.05,
-      "percentile_1y": 35.6
+      "return_5d_pct": 3.49,
+      "return_20d_pct": 0.07,
+      "percentile_1y": 36.0
     },
     "XLY": {
       "symbol": "XLY",
       "date": "2026-12-23",
-      "close": 118.43,
+      "close": 118.39,
       "prev_close": 117.54,
-      "change_pct": 0.76,
+      "change_pct": 0.72,
       "in_session": false,
       "close_from_quote": false,
-      "as_of": "2026-12-23T20:59:59+00:00",
+      "as_of": "2026-12-23T21:00:00+00:00",
       "sma150": 115.79,
-      "distance_from_sma150_pct": 2.28,
+      "distance_from_sma150_pct": 2.24,
       "streak_direction": "green",
       "streak_count": 1,
       "streak_through": "2026-12-23",
-      "return_5d_pct": 4.2,
-      "return_20d_pct": 1.28,
+      "return_5d_pct": 4.16,
+      "return_20d_pct": 1.25,
       "percentile_1y": 73.6
     }
   },
@@ -121,27 +121,27 @@
     "RSP": {
       "symbol": "RSP",
       "date": "2026-12-23",
-      "close": 215.99,
+      "close": 216.06,
       "prev_close": 214.79,
-      "change_pct": 0.56,
+      "change_pct": 0.59,
       "in_session": false,
       "close_from_quote": false,
-      "as_of": "2026-12-23T20:59:59+00:00",
+      "as_of": "2026-12-23T21:00:00+00:00",
       "sma150": 214.66,
-      "distance_from_sma150_pct": 0.62,
+      "distance_from_sma150_pct": 0.65,
       "streak_direction": "green",
       "streak_count": 1,
       "streak_through": "2026-12-23",
-      "return_5d_pct": 4.12,
-      "return_20d_pct": 1.49,
-      "percentile_1y": 78.0
+      "return_5d_pct": 4.16,
+      "return_20d_pct": 1.52,
+      "percentile_1y": 78.4
     },
     "SPY": {
       "symbol": "SPY",
       "date": "2026-12-23",
-      "close": 734.46,
+      "close": 734.44,
       "prev_close": 731.48,
-      "change_pct": 0.41,
+      "change_pct": 0.4,
       "in_session": false,
       "close_from_quote": false,
       "as_of": "2026-12-23T21:00:00+00:00",
@@ -154,12 +154,12 @@
       "return_20d_pct": 1.68,
       "percentile_1y": 48.8
     },
-    "rsp_minus_spy_20d_pct": -0.19
+    "rsp_minus_spy_20d_pct": -0.16
   },
   "fear_greed": {
-    "score": 48.5,
+    "score": 48.7,
     "rating": "neutral",
-    "as_of": "2026-12-23T20:51:55+00:00",
+    "as_of": "2026-12-23T21:41:47+00:00",
     "previous_close": 44.1,
     "previous_1_week": 28.2
   },
@@ -176,20 +176,20 @@
     {
       "symbol": "XLE",
       "name": "Energy",
-      "close": 61.53,
-      "change_pct": 1.62,
-      "return_5d_pct": 8.02,
-      "return_20d_pct": 2.77,
-      "distance_from_sma150_pct": 0.81
+      "close": 61.54,
+      "change_pct": 1.64,
+      "return_5d_pct": 8.04,
+      "return_20d_pct": 2.79,
+      "distance_from_sma150_pct": 0.82
     },
     {
       "symbol": "XLC",
       "name": "Communication Services",
-      "close": 116.59,
-      "change_pct": 1.18,
-      "return_5d_pct": 7.94,
-      "return_20d_pct": 12.54,
-      "distance_from_sma150_pct": 5.89
+      "close": 116.62,
+      "change_pct": 1.21,
+      "return_5d_pct": 7.97,
+      "return_20d_pct": 12.57,
+      "distance_from_sma150_pct": 5.91
     },
     {
       "symbol": "XLI",
@@ -203,38 +203,38 @@
     {
       "symbol": "XLF",
       "name": "Financials",
-      "close": 55.51,
-      "change_pct": 1.02,
-      "return_5d_pct": 5.11,
-      "return_20d_pct": -0.25,
-      "distance_from_sma150_pct": -0.21
+      "close": 55.52,
+      "change_pct": 1.04,
+      "return_5d_pct": 5.13,
+      "return_20d_pct": -0.23,
+      "distance_from_sma150_pct": -0.19
     },
     {
       "symbol": "XLY",
       "name": "Consumer Discretionary",
-      "close": 118.43,
-      "change_pct": 0.76,
-      "return_5d_pct": 4.2,
-      "return_20d_pct": 1.28,
-      "distance_from_sma150_pct": 2.28
+      "close": 118.39,
+      "change_pct": 0.72,
+      "return_5d_pct": 4.16,
+      "return_20d_pct": 1.25,
+      "distance_from_sma150_pct": 2.24
     },
     {
       "symbol": "XLU",
       "name": "Utilities",
-      "close": 43.34,
-      "change_pct": 1.17,
-      "return_5d_pct": 3.46,
-      "return_20d_pct": 0.05,
-      "distance_from_sma150_pct": -0.19
+      "close": 43.35,
+      "change_pct": 1.19,
+      "return_5d_pct": 3.49,
+      "return_20d_pct": 0.07,
+      "distance_from_sma150_pct": -0.17
     },
     {
       "symbol": "XLB",
       "name": "Materials",
-      "close": 49.3,
-      "change_pct": 0.92,
-      "return_5d_pct": 2.71,
-      "return_20d_pct": -1.2,
-      "distance_from_sma150_pct": -3.62
+      "close": 49.31,
+      "change_pct": 0.94,
+      "return_5d_pct": 2.73,
+      "return_20d_pct": -1.18,
+      "distance_from_sma150_pct": -3.6
     },
     {
       "symbol": "XLRE",
@@ -257,19 +257,19 @@
     {
       "symbol": "XLP",
       "name": "Consumer Staples",
-      "close": 88.38,
-      "change_pct": 1.28,
-      "return_5d_pct": 0.55,
-      "return_20d_pct": -2.21,
-      "distance_from_sma150_pct": 2.76
+      "close": 88.37,
+      "change_pct": 1.27,
+      "return_5d_pct": 0.53,
+      "return_20d_pct": -2.22,
+      "distance_from_sma150_pct": 2.75
     }
   ],
   "sector_rotation": {
-    "defensive_avg_return_5d_pct": 2.0,
-    "cyclical_return_5d_pct": 4.2,
-    "defensive_minus_cyclical_5d_pct": -2.2,
+    "defensive_avg_return_5d_pct": 2.01,
+    "cyclical_return_5d_pct": 4.16,
+    "defensive_minus_cyclical_5d_pct": -2.15,
     "defensive_avg_return_20d_pct": -1.08,
-    "cyclical_return_20d_pct": 1.28,
-    "defensive_minus_cyclical_20d_pct": -2.36
+    "cyclical_return_20d_pct": 1.25,
+    "defensive_minus_cyclical_20d_pct": -2.33
   }
 }
