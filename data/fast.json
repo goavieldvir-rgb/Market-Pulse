@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:17:59+00:00",
+  "generated_at": "2026-12-24T19:42:28+00:00",
   "market": {
     "state": "closed",
     "session_open": "2026-12-24T14:30:00+00:00",
@@ -159,7 +159,7 @@
   "fear_greed": {
     "score": 54.3,
     "rating": "neutral",
-    "as_of": "2026-12-24T19:00:19+00:00",
+    "as_of": "2026-12-24T19:26:22+00:00",
     "previous_close": 48.7,
     "previous_1_week": 37.4
   },
