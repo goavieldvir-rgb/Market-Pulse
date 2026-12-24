@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:42:35+00:00",
+  "generated_at": "2026-12-24T22:03:10+00:00",
   "market": {
     "state": "closed",
     "session_open": "2026-12-24T14:30:00+00:00",
@@ -49,14 +49,14 @@
     "close": 14.82,
     "prev_close": 15.68,
     "change_pct": -5.48,
-    "in_session": true,
+    "in_session": false,
     "close_from_quote": false,
     "as_of": "2026-12-24T18:15:00+00:00",
     "sma150": 18.05,
     "distance_from_sma150_pct": -17.92,
     "streak_direction": "red",
-    "streak_count": 1,
-    "streak_through": "2026-12-23",
+    "streak_count": 2,
+    "streak_through": "2026-12-24",
     "return_5d_pct": -27.28,
     "return_20d_pct": -44.7,
     "percentile_1y": 5.6
@@ -159,7 +159,7 @@
   "fear_greed": {
     "score": 54.3,
     "rating": "neutral",
-    "as_of": "2026-12-24T20:14:17+00:00",
+    "as_of": "2026-12-24T21:01:10+00:00",
     "previous_close": 48.7,
     "previous_1_week": 37.4
   },
