@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:15:56+00:00",
+  "generated_at": "2026-12-27T11:26:31+00:00",
   "week_ending": "2026-12-24",
   "indices": [
     {
@@ -205,9 +205,9 @@
       "symbol": "CL=F",
       "name": "WTI oil",
       "date": "2026-12-24",
-      "close": 80.93,
+      "close": 80.63,
       "prev_close": 81.25,
-      "week_pct": -0.39,
+      "week_pct": -0.76,
       "week_high": 85.08,
       "week_low": 80.24
     },
@@ -215,19 +215,19 @@
       "symbol": "BZ=F",
       "name": "Brent oil",
       "date": "2026-12-24",
-      "close": 90.8,
+      "close": 87.94,
       "prev_close": 90.02,
-      "week_pct": 0.87,
+      "week_pct": -2.31,
       "week_high": 94.2,
-      "week_low": 89.37
+      "week_low": 87.41
     },
     {
       "symbol": "GC=F",
       "name": "Gold",
       "date": "2026-12-24",
-      "close": 3646.7,
+      "close": 3651.5,
       "prev_close": 3677.9,
-      "week_pct": -0.85,
+      "week_pct": -0.72,
       "week_high": 3708.0,
       "week_low": 3581.6
     }
