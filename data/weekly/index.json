@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "week_of": "2026-12-28",
+      "label": "Dec 28, 2026–Jan 1, 2027",
+      "title": "S&P 500 gains 1.78% and retakes its 200-day as 9 of 11 sectors rise; chips fall 4.7% as a China chip bill advances",
+      "published": "2026-12-27",
+      "file": "data/weekly/2026-12-28.json",
+      "title_he": "ה-S&P 500 עלה ב-1.78% וחזר מעל הממוצע ל-200 יום, ו-9 מתוך 11 הסקטורים עלו; השבבים ירדו ב-4.7% כשחוק השבבים לסין מתקדם"
+    },
+    {
       "week_of": "2026-12-14",
       "label": "Dec 14–18, 2026",
       "title": "A Fed hike and AI-financing fears sink the S&P 500 3.16%, with 10 of 11 sectors down",
