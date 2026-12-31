@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-12-31T02:01:33+00:00",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-31T08:00:22+00:00",
+  "as_of": "2026-12-30",
   "universe_size_requested": 503,
   "universe_size_matched": 503,
-  "pct_above_sma50": 49.9,
-  "count_above_sma50": 251,
+  "pct_above_sma50": 42.1,
+  "count_above_sma50": 212,
   "series": [
-    {
-      "d": "2025-12-16",
-      "v": 57.3
-    },
     {
       "d": "2025-12-17",
       "v": 58.9
@@ -1045,6 +1041,10 @@
     {
       "d": "2026-12-29",
       "v": 50.1
+    },
+    {
+      "d": "2026-12-30",
+      "v": 42.1
     }
   ],
   "note": "Approximation of the S5FI reading (% of S&P 500 members above their 50-day moving average) from a community-maintained constituent list and Yahoo Finance daily closes. Not an official index value."

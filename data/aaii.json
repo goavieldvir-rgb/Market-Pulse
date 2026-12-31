@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T02:01:33+00:00",
-  "survey_date": "2026-12-23",
-  "bullish_pct": 41.5,
-  "neutral_pct": 25.4,
-  "bearish_pct": 33.2,
-  "bull_bear_spread": 8.3,
+  "generated_at": "2026-12-31T08:00:22+00:00",
+  "survey_date": "2026-12-30",
+  "bullish_pct": 38.7,
+  "neutral_pct": 28.5,
+  "bearish_pct": 32.8,
+  "bull_bear_spread": 5.9,
   "historical_avg": {
     "bullish": 37.5,
     "neutral": 31.5,
@@ -214,6 +214,12 @@
       "bullish": 41.5,
       "neutral": 25.4,
       "bearish": 33.2
+    },
+    {
+      "date": "2026-12-30",
+      "bullish": 38.7,
+      "neutral": 28.5,
+      "bearish": 32.8
     }
   ],
   "source": "https://www.aaii.com/sentimentsurvey",
